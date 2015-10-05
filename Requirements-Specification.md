@@ -78,7 +78,19 @@ US03.09.01
 
 US06.01.01
 
+As a claimant, I want to optionally attach photographs of items to the item. Photos are optional for items.
+
+Task: When creating an item and when viewing its details from inventory, there is a field where the user can attach a photo from supported file types. This field does not need to be filled to create or edit an item.
+
+Tests: test for method to return an exception if a non-supported file type is entered, test that any methods that may call for an image support no image
+
 US06.02.01
+
+As an owner, I want to view any attached photograph for an item.
+
+Task: When creating an item or viewing its details in inventory, load and display an attached image if present and potentially load a default blank or no image otherwise.
+
+Tests: test that an 
 
 US06.03.01
 
