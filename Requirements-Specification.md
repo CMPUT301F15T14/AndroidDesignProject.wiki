@@ -1,6 +1,6 @@
 [From this page](https://eclass.srv.ualberta.ca/mod/page/view.php?id=1646330) 
 
-### Inventory
+## Inventory
 
 **Andy does:**
 
@@ -24,7 +24,7 @@ US01.06.01
 US01.07.01
 
 
-### Friends
+## Friends
 
 US02.01.01
 
@@ -38,7 +38,7 @@ US02.04.01
 
 US02.05.01
 
-### Browse Search Inventories of Friends
+## Browse Search Inventories of Friends
 
 US03.01.01
 
@@ -50,7 +50,7 @@ US03.01.03
 
 US03.02.01
 
-### Trade with Friends
+## Trade with Friends
 
 US03.01.01
 
@@ -74,7 +74,7 @@ US03.08.01
 
 US03.09.01
 
-### Photographs of Items
+## Photographs of Items
 
 US06.01.01
 
@@ -88,7 +88,7 @@ US06.04.01
 
 US06.04.01 (same number, different case)
 
-### Offline Behaviour
+## Offline Behaviour
 
 US09.01.01
 
