@@ -156,6 +156,25 @@ Test: test that the deleted image has returned to default
 
 US06.04.01
 
+As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
+
+Task: When a user adds an image, run a check that its size is below 65536. Else ask the user to upload a smaller image.
+
+Test: throw an exception if the image is too large
+
+    import java.lang.instrument.Instrumentation;
+    public class PhotoTest {
+        public void sizeTest() {
+            Photo photo = new Photo();
+            BufferedImage image = new BufferedImage(oversizedinput);
+            try {
+                photo.add(image);
+                fail("Added despite oversized");
+            } catch (ImageTooLargeException custom) {
+            }
+        }
+    }
+
 **Joel does:**
 
 US06.04.01 (same number, different case)
