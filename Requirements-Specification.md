@@ -100,16 +100,50 @@ US06.04.01
 
 US06.04.01 (same number, different case)
 
+As a borrower, I want to enable or disable photograph downloads.
+
+Task: Need a settings activity that encapsulates all user options, accessible from the home screen. A toggle control allows the user enable and disable photograph downloads.
+
+Tests:
+
 ## Offline Behaviour
 
 US09.01.01
 
+As an owner, I want to make inventory items while offline, and push application and expense information online once I get connectivity.
+
+Task: App functionality will remain when offline. If the user attempts to post an inventory item when the connection is down. The activity for creating/editing each inventory item should have a "publish" button that pushes information to the web. Any information that is not "published" will still be stored locally, and the user may return to an item and publish it at any time.
+
+Tests:
+
 US09.02.01
+
+As a borrower, I want to make trades while offline, and push application and expense information online once I get connectivity.
+
+Task: This feature is only possible for items listed by friends, as the information is cached for offline use (see below). If the user attempts to offer a trade while offline, the application and expense information will be stored temporarily (to a file if needed). The app will need to check for connectivity periodically and push this information when it becomes available.
+
+Tests:
 
 US09.03.01
 
+As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
+
+Task: When the user requests inventory information from a friend, it will be stored in a cache. Each item will also be stored with the last time it was updated (this will save time downloading picture information even when online). The user should have access to their friends list. When offline, this will provide access to friends' profiles the cached inventory information.
+
+Tests: 
+
 US10.01.01
+
+As a user, I should be to specify if I download images or not.
+
+Task: This is described in US06.04.01. 
+
+Tests:
 
 **Extra case**
 
 US10.02.01
+
+Task: The settings menu will also allow the user to configure profile information including username, contact information and city. 
+
+Tests: 
