@@ -74,6 +74,26 @@ US03.08.01
 
 US03.09.01
 
+As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+
+Task: Have a 'Trades' option to view past and ongoing trades. This view should include trades where the user was on either side, possibly with some distinction between the two in the view.
+
+Test:
+
+    public class TradeListTest() {
+        public void tradeViewTest() {
+            User user = new User();
+            User otheruser = new User();
+            TradeList tradeList = new TradeList();
+            Trade trade1 = new Trade(user, otheruser,);
+            Trade trade2 = new Trade(otheruser, user);
+            tradeList.add(trade1);
+            tradeList.add(trade2);
+            ArrayList<Trade> = tradeList.get(user);
+            assertEquals(ArrayList.length(), 2);
+        }
+    }
+
 ## Photographs of Items
 
 US06.01.01
