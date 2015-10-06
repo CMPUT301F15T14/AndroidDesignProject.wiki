@@ -62,12 +62,133 @@ US03.03.01
 
 US03.04.01
 
+As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
+
+<u>Task:</u>
+A dialogue or similar, asking whether user wants to offer a counter trade or not.
+If so then a view showing the counter trade should emerge: showing all the declined-trade items in the view.
+
+<u>Test:</u>
+``` Java
+public class CounterOfferTest extends ActivityInstrumentationTestCase2 {
+	public void testCounterOfferDialog() {
+        // Setting up items to trade
+        Item item1 = new Item();
+        Item item2 = new Item();
+
+        // Creating some trades
+        Trade yesCounter = new Trade();
+        Trade noCounter = new Trade();
+
+        // Adding items to the trade that matters
+        yesCounter.addItem(item1);
+        yesCounter.addItem(item2);
+
+        // The arguments will be coming from the dialogue I assume
+        yesCounter.setWantCounterOffer(Boolean.TRUE);
+        noCounter.setWantCounterOffer(Boolean.FALSE);
+
+        // Actual testing here:
+        Boolean offeredCounter = yesCounter.getWantCounterOffer();
+        Boolean offeredCounterNo = noCounter.getWantCounterOffer();
+        assertEquals(Boolean.TRUE, offeredCounter);
+        assertEquals(Boolean.FALSE, offeredCounterNo);
+
+        Trade counterTrade = yesCounter.createCounterTrade();
+		ArrayList<Item> itemsCounter = counterTrade.getItemsTrading();
+        assertEquals(Boolean.TRUE, itemsCounter.contains(item1));
+        assertEquals(Boolean.TRUE, itemsCounter.contains(item2));
+    }
+}
+```
 US03.05.01
 
+As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
+
+<u>Task:</u>
+On the composing screen you have the list of items or spots indicating that items can go there, and you can add or remove items in this trade.
+
+<u>Test:</u>
+``` Java
+public class EditTradeTest extends ActivityInstrumentationTestCase2 {
+	public void testEditTrade() {
+		Trade trade= new Trade();
+		Item item1 = new Item();
+		Item item2 = new Item();
+		Item item3 = new Item();
+
+		trade.addItem(item1);
+		trade.addItem(item2);
+
+		ArrayList<Item> itemsCounter0 = trade.getItemsTrading();
+		assertEquals(Boolean.TRUE, itemsCounter0.contains(item1));
+		assertEquals(Boolean.TRUE, itemsCounter0.contains(item2));
+
+		trade.removeItem(item1);
+
+		ArrayList<Item> itemsCounter1 = trade.getItemsTrading();
+		assertEquals(Boolean.FALSE, itemsCounter1.contains(item1));
+		assertEquals(Boolean.TRUE, itemsCounter1.contains(item2));
+
+		trade.clearAllItems();
+		ArrayList<Item> itemsCounter2 = trade.getItemsTrading();
+		assertEquals(0, itemsCounter2.size());
+	}
+}
+```
 US03.06.01
 
+As a borrower, when composing a trade or counter-trade I can delete the trade
+
+<u>Task:</u>
+On the composing screen you have an option to delete this trade.
+
+<u>Test:</u>
+``` Java 
+public class DeleteTradeTest extends ActivityInstrumentationTestCase2 {
+	public void testDeleteTrade() {
+		Trade trade = new Trade();
+		trade.deleteTrade();
+		assertNull(trade);
+	}
+}
+```
 US03.07.01
 
+As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
+
+<u>Task:</u>
+When the owner pressed accept, a view appears and should ask the owner to put comment in how to continue on with the trade. And another button to send off the email.
+
+<u>Test:</u>
+``` Java
+public class AcceptTradeTest extends ActivityInstrumentationTestCase2 {
+	public void testAcceptTrade() {
+        String comment = "Meet me tmrw in that dark alley @ 2300 sharp.";
+        String itemInfo = "P.T.";
+        String ownerName = "Konami";
+        User owner= new User();
+        owner.setName = ownerName;
+
+        Trade trade = new Trade();
+        trade.setOwner(owner);
+
+        Item item = new Item();
+        item.setInfo(itemInfo);
+
+        trade.addItem(item);
+        trade.acceptTrade();
+        trade.setComments(comment);
+        
+        String message = trade.getTradeInfo(trade);
+        assertEquals(true, message.contains(ownerName));
+        assertEquals(true, message.contains(itemInfo));
+        assertEquals(true, message.contains(comment));
+        
+        trade.sendEmail();
+    }
+}
+```
 US03.08.01
 
 **Suzanne does:**
