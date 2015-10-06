@@ -42,13 +42,13 @@ US02.04.01
 
 As an owner or borrower, I will have a profile where by my contact information and city are recorded.
 
-Task: 
+Task: A page for owner or borrower to complete their contact information and city. Then save their information.
 
 US02.05.01
 
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 
-Task:
+Task: A page to view one's profile, if two of them are friends. Not know if two of them are not friend but they knew each other counts?
 
 ## Browse Search Inventories of Friends
 
@@ -56,13 +56,13 @@ US03.01.01
 
 As an borrower, I want to search the inventories of my friends.
 
-Task:
+Task: A page for filtering inventories from all friends.
 
 US03.01.02
 
 As an borrower, I want to search/browse the inventories of my friends by category.
 
-Task:
+Task: An option for filtering inventories from all friends by category.
 
 **Aaron does:**
 
