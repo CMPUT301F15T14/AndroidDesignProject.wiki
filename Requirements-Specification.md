@@ -34,9 +34,15 @@ US02.02.01
 
 US02.03.01
 
+As an owner, I want to remove friends
+
 US02.04.01
 
+As an owner or borrower, I will have a profile where by my contact information and city are recorded.
+
 US02.05.01
+
+As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 
 ## Browse Search Inventories of Friends
 
