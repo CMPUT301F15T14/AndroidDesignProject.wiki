@@ -87,6 +87,7 @@ As an owner, upon declining a trade I can offer a counter trade initialized with
 <u>Task:</u>
 A dialogue or similar, asking whether user wants to offer a counter trade or not.
 If so then a view showing the counter trade should emerge: showing all the declined-trade items in the view.
+*Concern: Not yet testing if current user is owner or not.
 
 <u>Test:</u>
 ``` Java
