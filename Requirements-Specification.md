@@ -82,7 +82,20 @@ As a claimant, I want to optionally attach photographs of items to the item. Pho
 
 Task: When creating an item and when viewing its details from inventory, there is a field where the user can attach a photo from supported file types. This field does not need to be filled to create or edit an item.
 
-Tests: test for method to return an exception if a non-supported file type is entered, test that any methods that may call for an image support no image
+Tests:
+Tests: test for method to return an exception if a non-supported file type is entered
+
+    public class ItemTest {
+        public void photoDetailTest() {
+            Photo photo = new Photo();
+            BufferedImage wrongtype = new BufferedImage(wrongtype);
+            try {
+                photo.add(wrongtype);
+                fail("Exception wasn't thrown");
+	    } catch (IIO Exception wrongimagetype) {
+            } 
+        }
+    }
 
 US06.02.01
 
@@ -90,9 +103,36 @@ As an owner, I want to view any attached photograph for an item.
 
 Task: When creating an item or viewing its details in inventory, load and display an attached image if present and potentially load a default blank or no image otherwise.
 
-Tests: test that an 
+Tests: test that an image is loaded, specifically the user-uploaded image if there is one and a default otherwise.
+    
+    public class PhotoTest {
+        public void loadTest() {
+            Photo photo = new Photo();
+            BufferedImage load1 = photo.get();
+            assertEquals(load1, default);
+            BufferedImage image = new BufferedImage(input);
+            photo.add(image);
+            assertEquals(photo.get(), image);
+        }
+    }
 
 US06.03.01
+
+As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.
+
+Task: When viewing an item's details, allow an option to deleted the attached photograph. This should reset the photo to default.
+
+Test: test that the deleted image has returned to default
+
+    public class PhotoTest {
+        public void deleteTest() {
+            Photo photo = new Photo();
+            BufferedImage image = new BufferedImage(image);
+            photo.add(image);
+            photo.delete();
+            assertEquals(photo.get(), default);
+        }
+    }
 
 US06.04.01
 
