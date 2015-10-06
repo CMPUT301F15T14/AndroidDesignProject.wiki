@@ -36,19 +36,33 @@ US02.03.01
 
 As an owner, I want to remove friends
 
+Task:
+
 US02.04.01
 
 As an owner or borrower, I will have a profile where by my contact information and city are recorded.
+
+Task:
 
 US02.05.01
 
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 
+Task:
+
 ## Browse Search Inventories of Friends
 
 US03.01.01
 
+As an borrower, I want to search the inventories of my friends.
+
+Task:
+
 US03.01.02
+
+As an borrower, I want to search/browse the inventories of my friends by category.
+
+Task:
 
 **Aaron does:**
 
