@@ -185,6 +185,16 @@ Task: Need a settings activity that encapsulates all user options, accessible fr
 
 Tests:
 
+    public class ConfigurationTest {
+        public void SetPhotoDownloadTest() {
+            Configuration config = new Configuration();
+            config.setDownloadPhotos(Boolean.FALSE);
+            assertEquals(config.getDownloadPhotos, Boolean.FALSE);
+            // TODO - need to test whether photos get downloaded
+            // will depend on how UI and other classes are implemented
+        }
+    }
+
 ## Offline Behaviour
 
 US09.01.01
