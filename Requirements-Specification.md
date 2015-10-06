@@ -36,13 +36,13 @@ US02.03.01
 
 As an owner, I want to remove friends
 
-Task:
+Task: An owner can remove his friends when he wants to. A dialog should pop up to reconfirm that he is removing the one he wants to.
 
 US02.04.01
 
 As an owner or borrower, I will have a profile where by my contact information and city are recorded.
 
-Task:
+Task: 
 
 US02.05.01
 
