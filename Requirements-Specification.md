@@ -18,13 +18,11 @@ Task: Click the Inventory button and open a new activity called Inventory which 
 Test:
     
     public class InventoryTest extends ActivityInstrumentationTestCase2{
-    public void ViewInventory(){
-        
-        ItemList itemList = new ItemList();
-        ItemList.addItem(Item);
-
-    }
-}    
+       public void ViewInventory(Item testItem){
+          ItemList itemlist = new ItemList();
+          ItemList.addItem(testItem);
+       }
+    }    
 
 US01.03.01
 
