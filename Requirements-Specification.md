@@ -10,6 +10,19 @@ As an owner, I want to remove, edit, or add an item to my inventory that I want 
 
 Task:  In the item list activity, there is a button named Share and after click this button, we can share the items which clicked. The item list should includes the details for items, like quantity, quality, name, and category. And there is another button named Edit, click Edit button and open a dialog or new activity to choose one of remove, edit or add this item which in this list to my inventory.
 
+Test:
+    public  void addItem(ItemList Item){
+        Item item1 = new Item();
+        ItemList itemList = new ItemList();
+        itemList.addItem(Item1);
+
+    }
+    public void removeOneItem(ItemList Item){
+        Item item1 = new Item();
+        ItemList itemList = new ItemList();
+        itemList.removeItem(Item1);
+    }
+    }
 US01.02.01
 
 As an owner, I want to view my inventory and its details
