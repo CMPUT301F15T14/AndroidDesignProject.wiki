@@ -35,14 +35,11 @@ Test:
         } catch (IOException e) {
             throw new RuntimeException(e);
         }
-
     }
 }
+     
 
-    
-    
-
-
+     
 US01.03.01
 
 As an owner, I want to view each of my inventory items.
