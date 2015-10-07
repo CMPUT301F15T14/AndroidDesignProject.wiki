@@ -16,6 +16,7 @@ As an owner, I want to view my inventory and its details
 
 Task: Click the Inventory button and open a new activity called Inventory which include all items are added into inventory list. And the inventory list includes all items’ details. 
 Test:
+    
     public class InventoryTest extends ActivityInstrumentationTestCase2{
     public void ViewInventory(){
         ItemList itemList = new ItemList();
