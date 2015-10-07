@@ -19,25 +19,12 @@ Test:
     
     public class InventoryTest extends ActivityInstrumentationTestCase2{
     public void ViewInventory(){
+        
         ItemList itemList = new ItemList();
-        ItemList.loadFromFile();
-        }
-    public void loadFromFile() {
-        try {
-            FileInputStream fis = context.openFileInput(FILENAME);
-            BufferedReader in = new BufferedReader(new InputStreamReader(fis));
-            Gson gson =new Gson();
-            //Taken from https://google-gson.googlecode.com/svn/trunk/gson/docs/javadocs/com/google/gson/Gson.html
-            Type listType = new TypeToken<ArrayList<Integer>>() {}.getType();
-            Item=(gson.fromJson(in, listType));
-        } catch (FileNotFoundException e) {
-            Item= new ArrayList<Integer>();
-        } catch (IOException e) {
-            throw new RuntimeException(e);
-        }
+        ItemList.addItem(Item);
 
     }
-    }
+}    
 
 US01.03.01
 
