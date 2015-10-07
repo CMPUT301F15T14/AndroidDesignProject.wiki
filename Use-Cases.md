@@ -10,6 +10,8 @@
 
 ### Photographs of Items
 
+***
+
 >**AttachPhotographToItem**
 
 >_Participating Actors:_ Owner
@@ -26,11 +28,11 @@
 
 >1. System opens Device's Photo Gallery and prompts Owner to choose a photo
 
->2. User chooses a Photo
+>2. Owner chooses a Photo
 
 >3. System uploads Photo
 
->4. User confirms and saves Item Details
+>4. Owner confirms and saves Item Details
 
 >_Exceptions:_ 
 
@@ -53,6 +55,46 @@
 >_Notes:_
 
 >_Open Issues:_
+
+***
+
+>**DeletePhotographOfItem**
+
+>_Participating Actors:_ Owner
+
+>_Goal:_ Owner deletes a photograph from their item
+
+>_Trigger:_ Owner edits Details on Item
+
+>_Precondition:_ Owner has uploaded a Photograph of the Item
+
+>_Postcondition:_ On success, a Photograph is deleted from Item Details
+
+>_Basic Flow:_ 
+
+>1. System prompts Owner to confirm deletion of Photo
+
+>2. Owner confirms deletion
+
+>3. System removes Photo from Item Details
+
+>_Exceptions:_ 
+
+>_Qualities:_ 
+
+>_Constraints:_
+
+>_Includes:_
+
+>_Extends:_
+
+>_Related Artifacts:_ US06.01.01, US06.02.01, US06.04.01
+
+>_Notes:_
+
+>_Open Issues:_
+
+***
 
 ### Offline Behaviour
 
