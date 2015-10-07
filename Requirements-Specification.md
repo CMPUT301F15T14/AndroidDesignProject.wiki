@@ -10,6 +10,32 @@ As an owner, I want to remove, edit, or add an item to my inventory that I want 
 
 Task:  In the item list activity, there is a button named Share and after click this button, we can share the items which clicked. The item list should includes the details for items, like quantity, quality, name, and category. And there is another button named Edit, click Edit button and open a dialog or new activity to choose one of remove, edit or add this item which in this list to my inventory.
 
+public class EditTradeTest extends ActivityInstrumentationTestCase2 {
+    public void testEditTrade() {
+        Trade trade= new Trade();
+        Item item1 = new Item();
+        Item item2 = new Item();
+        Item item3 = new Item();
+
+        trade.addItem(item1);
+        trade.addItem(item2);
+
+        ArrayList<Item> itemsCounter0 = trade.getItemsTrading();
+        assertEquals(Boolean.TRUE, itemsCounter0.contains(item1));
+        assertEquals(Boolean.TRUE, itemsCounter0.contains(item2));
+
+        trade.removeItem(item1);
+
+        ArrayList<Item> itemsCounter1 = trade.getItemsTrading();
+        assertEquals(Boolean.FALSE, itemsCounter1.contains(item1));
+        assertEquals(Boolean.TRUE, itemsCounter1.contains(item2));
+
+        trade.clearAllItems();
+        ArrayList<Item> itemsCounter2 = trade.getItemsTrading();
+        assertEquals(0, itemsCounter2.size());
+    }
+}
+
 US01.02.01
 
 As an owner, I want to view my inventory and its details
@@ -17,27 +43,6 @@ As an owner, I want to view my inventory and its details
 Task: Click the Inventory button and open a new activity called Inventory which include all items are added into inventory list. And the inventory list includes all items’ details. 
 Test: 
 
-public class InventoryTest{
-    public void ViewInventory(){
-        ItemList itemList = new ItemList();
-        ItemList.loadFromFile();
-        }
-    public void loadFromFile() {
-        try {
-            FileInputStream fis = context.openFileInput(FILENAME);
-            BufferedReader in = new BufferedReader(new InputStreamReader(fis));
-            Gson gson =new Gson();
-            //Taken from https://google-gson.googlecode.com/svn/trunk/gson/docs/javadocs/com/google/gson/Gson.html
-            Type listType = new TypeToken<ArrayList<Integer>>() {}.getType();
-            Item=(gson.fromJson(in, listType));
-        } catch (FileNotFoundException e) {
-            Item= new ArrayList<Integer>();
-        } catch (IOException e) {
-            throw new RuntimeException(e);
-        }
-
-    }
-}
 
 US01.03.01
 
