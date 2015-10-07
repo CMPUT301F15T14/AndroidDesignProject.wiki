@@ -45,6 +45,20 @@ As an owner, I want to view each of my inventory items.
 
 Task: In inventory list, each item can be clicked and open a new activity named ItemViewDetails. In this activity, item which be selected should show the details like quality, quantity, name and category.
 
+Test: 
+ 
+    public class InventoryTest extends ActivityInstrumentationTestCase2{
+       public void ViewEachItem(){
+          Item item1 = new Item();
+          ItemList itemList = new ItemList();
+          itemList.addItem(item1);
+          itemList.saveInFile();
+        
+          itemList.loadFromFile(item1);
+        
+      }
+    }
+
 US01.03.01 (repeated on page too..same number but different case)
 
 As an owner, not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be. As an owner, I might use them for trades.
