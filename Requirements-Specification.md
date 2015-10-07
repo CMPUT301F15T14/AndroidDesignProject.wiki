@@ -10,16 +10,14 @@ As an owner, I want to remove, edit, or add an item to my inventory that I want 
 
 Task:  In the item list activity, there is a button named Share and after click this button, we can share the items which clicked. The item list should includes the details for items, like quantity, quality, name, and category. And there is another button named Edit, click Edit button and open a dialog or new activity to choose one of remove, edit or add this item which in this list to my inventory.
 
-public ImportantTweet(String text) {
-        super(text);// "super" called back the text in tweet
-    }
-
 US01.02.01
 
 As an owner, I want to view my inventory and its details
 
 Task: Click the Inventory button and open a new activity called Inventory which include all items are added into inventory list. And the inventory list includes all items’ details. 
 Test: 
+    Markdown wraps code blocks in pre-formatted tags to preserve indentation in your code blocks. To create a code block, indent the entire block by at least 4 spaces or one tab. Markdown will strip the extra indentation you’ve added to the code block.
+    
 
 
 US01.03.01
