@@ -184,4 +184,82 @@ List all items with the details.(Detail includes name , quantity, quality, categ
 
 ### Offline Behaviour
 
+
+|||
+|----:|-----|
+|Use Case Name|EnableDisablePhotographDownloads|	
+|User Stories|US06.04.01, US10.01.01|
+|Participating Actors|Game Borrowers|
+|Goal|Enable or disable photograph downloads.|
+|Trigger|Remove Friend button|	
+|Precondition| |	
+|Postcondition|On success, the setting is changed such that the app will either start or stop downloading images.|
+|Basic Flow|
+1|Borrower clicks “settings” in the main menu.|
+2|All settings for the app are presented including a toggle button listed as “Download photographs”.|
+3|Pressing this button will enable/disable this setting|
+4|The borrower searches the system and selects an inventory item from another user. If the setting is disable, no pictures will be downloaded or displayed. If enabled, any available pictures will be downloaded and displayed.|
+|Exceptions|If the photo is cached it will be displayed as usual since it does not require a download.|
+
+### Offline Behaviour
+
+|||
+|----:|-----|
+|Use Case Name|CreateInventoryItemsOffline|	
+|User Stories|US09.01.01, US09.02.01|
+|Participating Actors|Game Owners|
+|Goal|An owner may add a game to the inventory when offline.|
+|Trigger|The user attempts to add a game to the inventory while internet connectivity is down.|	
+|Precondition|Internet connectivity is not available. |	
+|Postcondition|On success, the added inventory item is placed in queue to be pushed when connectivity is restored.|
+|Basic Flow|
+1|User enters “New menu item” from the navigation display.|
+2|Information may be entered as usual.|
+3|After clicking save, a notification window alerts the user that the new item will be published when connectivity is restored.|
+|Exceptions| |
+
+|||
+|----:|-----|
+|Use Case Name|PushChangesMadeOffline|	
+|User Stories|US09.01.01, US09.02.01|
+|Participating Actors|Game Owners, Game Borrowers|
+|Goal|An owner may add a game to her inventory when offline and push the changes when connectivity returns. A borrower may offer a trade offline and push the changes when connectivity |
+|Trigger|Online connectivity is restored.|	
+|Precondition|Unpublished changes made offline exist in the queue. |	
+|Postcondition|OOn success, items are pushed online.|
+|Basic Flow|
+1|User restores online connectivity.|
+2|The unpublished data is pushed from behind the scenes.(no user intervention required).|
+|Exceptions| |
+
+|||
+|----:|-----|
+|Use Case Name|TradeItemsOffline|	
+|User Stories|US09.01.01, US09.02.01|
+|Participating Actors|Game Borrowers|
+|Goal|An owner may offer trades while offline and have the expense information pushed online when connectivity is restored.  |
+|Trigger|An owner attempts to make a trade while offline.|	
+|Precondition|The person being traded with has their information cached. |	
+|Postcondition|On success, the trade information is put onto a queue to be pushed online.|
+|Basic Flow|
+1|User accesses a cached profile through their friends list.|
+2|The user requests a trade, indicating the expense information|
+3|After clicking “Request Trade”, the trade info is placed on a queue to be pushed online.|
+|Exceptions| |
+
+|||
+|----:|-----|
+|Use Case Name|CacheViewedFriendsProfiles|	
+|User Stories|US09.03.011|
+|Participating Actors|Game Borrowers|
+|Goal|When the borrower views the profile of a friend, it is cached locally so that it can be viewed offline |
+|Trigger|A user browses the the inventory of someone on their friends list..|	
+|Precondition|The profile of the friend being viewed has items in their inventory|	
+|Postcondition|On success, the inventory items are cached locally.|
+|Basic Flow|
+1|A user selects “view inventory” on the profile of another user on their friends list.|
+2|The inventory is saved to a file on the device.|
+|Exceptions| |
+### Configuration
+
 ### Configuration
