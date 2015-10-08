@@ -4,7 +4,7 @@
 
 ***
 
->**EditItemStatusInInventory**
+>**Use Case: EditItemStatusInInventory**
 
 Participating Actors: Owner
 
