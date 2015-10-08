@@ -245,8 +245,8 @@ Task: A page for filtering inventories from all friends.
 public class SearchInventory extends ActivityInstrumentationTestCase2 {
 	public void testSearchInventory() {
 		InventoryList inventoryList = new InventoryList();
-                Inventory inventory = new Inventory();
-                inventoryList.addInventory("test");
+		Inventory inventory = new Inventory();
+		inventoryList.addInventory("test");
 		assertEquals(inventoryList[0], "test");
 	}
 }
@@ -278,8 +278,8 @@ Task: An option for filtering inventories from all friends by category.
 public class SearchByCategory extends ActivityInstrumentationTestCase2 {
 	public void testSearchByCategory() {
 		InventoryList inventoryList = new InventoryList();
-                Inventory inventory = new Inventory();
-                inventoryList.addInventoryCategory("test");
+		Inventory inventory = new Inventory();
+		inventoryList.addInventoryCategory("test");
 		assertEquals(inventoryList[0], "test");
 	}
 }
