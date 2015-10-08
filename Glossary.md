@@ -21,6 +21,9 @@ Offline
 Photo
 > Bitmap file used to store image data in the app.
 
+Profile
+> A user profile is a visual display of personal data associated with a specific user. [Source](https://en.wikipedia.org/wiki/User_profile)
+
 System
 > The underlying code that makes the app work.
 
