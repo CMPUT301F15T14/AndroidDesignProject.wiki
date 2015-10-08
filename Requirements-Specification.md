@@ -181,7 +181,7 @@ Task: A page for owner or borrower to complete their contact information and cit
 public class AddProfile extends ActivityInstrumentationTestCase2 {
 	public void testAddFriends() {
 		Profile profile = new Profile();
-                profile.addProfile("test");
+		profile.addProfile("test");
 		assertProfile("test", profile);
 	}
 }
@@ -210,8 +210,8 @@ Task: A page to view one's profile, if two of them are friends. Not know if two 
 public class GetFriendProfile extends ActivityInstrumentationTestCase2 {
 	public void testGetFriendProfile() {
 		Friend friend = new Friend();
-                friend.addFriend("test");
-                friend.addProfile("Hi");
+		friend.addFriend("test");
+		friend.addProfile("Hi");
 		friend.getFriendProfile("test");
 		assertEquals("Hi",friend.getFriendProfile("test"));
 	}
