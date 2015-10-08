@@ -399,7 +399,6 @@ public class EditTradeTest extends ActivityInstrumentationTestCase2 {
 		Trade trade= new Trade();
 		Item item1 = new Item();
 		Item item2 = new Item();
-		Item item3 = new Item();
 
 		trade.addItem(item1);
 		trade.addItem(item2);
