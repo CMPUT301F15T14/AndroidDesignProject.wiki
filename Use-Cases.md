@@ -6,23 +6,28 @@
 
 >**Use Case: EditItemStatusInInventory**
 
->_Participating Actors: Owner
+>Participating Actors: Owner
 
->_Goal: remove, add or edit item status which in Inventory list. Status include name, quantity, quality, category and share or not share.
+>Goal: remove, add or edit item status which in Inventory list. Status include name, quantity, quality, category and share or not share.
 
->_Trigger: Press the button Edit in Inventory activity.
+>Trigger: Press the button Edit in Inventory activity.
 
->_Precondition:
+>Precondition:
 
->_Postcondition: On success, the item added in inventory or changed name, quantity,quality category or move to share list.
+>Postcondition: On success, the item added in inventory or changed name, quantity,quality category or move to share list.
 
->_Basic Flow: 
->_1. In Inventory activity, owner press the Edit button.
->_2. The item list enter editable status and owner can edit the item status.
->_3. After edit item status, press button “Finish”.
->_4. Pop up a dialog, shows “Save” and “Cancel”. If choose Save, then save the changing for item status, otherwise give up the changing for item status.
+>Basic Flow: 
 
-Exceptions:
+>1. In Inventory activity, owner press the Edit button.
+
+>2. The item list enter editable status and owner can edit the item status.
+
+>3. After edit item status, press button “Finish”.
+
+>4. Pop up a dialog, shows “Save” and “Cancel”. If choose Save, then save the changing for item status, otherwise give up the changing for item status.
+
+>Exceptions:
+
 If owner changed the status with no different with previous status, then clicked “Save”. It could be replace the old status but with nothing changed.
 
 
