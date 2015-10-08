@@ -1,6 +1,6 @@
 ## Welcome to the AndroidDesignProject wiki!
 
-[Definitions and Terminology](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Definitions-and-Terminology)
+[Glossary](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Glossary)
 
 [Requirements Specification](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Requirements-Specification)
 
