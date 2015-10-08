@@ -181,10 +181,6 @@ List all items with the details.(Detail includes name , quantity, quality, categ
 |Notes|
 |Open Issues|
 
-
-### Offline Behaviour
-
-
 |||
 |----:|-----|
 |Use Case Name|EnableDisablePhotographDownloads|	
@@ -260,6 +256,4 @@ List all items with the details.(Detail includes name , quantity, quality, categ
 1|A user selects “view inventory” on the profile of another user on their friends list.|
 2|The inventory is saved to a file on the device.|
 |Exceptions| |
-### Configuration
-
 ### Configuration
