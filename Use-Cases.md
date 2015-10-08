@@ -5,7 +5,6 @@
 ***
 
 >**EditItemStatusInInventory**
-Use Case Name:  EditItemStatusInInventory
 
 Participating Actors: Owner
 
@@ -27,8 +26,7 @@ Exceptions:
 If owner changed the status with no different with previous status, then clicked “Save”. It could be replace the old status but with nothing changed.
 
 
->**EditItemStatusInInventory**
-Use Case Name: ViewInventory.
+>**ViewInventory**
 
 Participating Actors: Owner.
 
@@ -48,7 +46,7 @@ List all items with the details.(Detail includes name , quantity, quality, categ
 Exceptions: Detail doesn’t show if there is no item in inventory.
 
 
-Use Case Name: ViewEachItemInInventory
+>**ViewEachItemInInventory**
 
 Participating Actors: Owner
 
@@ -67,8 +65,7 @@ Enter a new view, list details about this item. Item’s name is the view’s na
 Exceptions: no item in inventory.
 
 
-
-Use Case Name:ItemListsInInventory
+>**ItemListsInInventory**
 
 Participating Actors: Owner
 
@@ -90,7 +87,7 @@ Exceptions:
 
 
 
-Use Case Name: EditNModifyItemInInventory
+>**EditNModifyItemInInventory**
 
 Participating Actors: Owner
 
