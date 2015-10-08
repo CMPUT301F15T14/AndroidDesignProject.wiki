@@ -337,33 +337,24 @@ If so then a view showing the counter trade should emerge: showing all the decli
 <u>Test:</u>
 ``` Java
 public class CounterOfferTest extends ActivityInstrumentationTestCase2 {
-	public void testCounterOfferDialog() {
+	public void testOfferCounterTrade() {
         // Setting up items to trade
         Item item1 = new Item();
         Item item2 = new Item();
 
         // Creating some trades
         Trade yesCounter = new Trade();
-        Trade noCounter = new Trade();
 
-        // Adding items to the trade that matters
+        // Adding items to the trade
         yesCounter.addItem(item1);
         yesCounter.addItem(item2);
 
-        // The arguments will be coming from the dialogue I assume
-        yesCounter.setWantCounterOffer(Boolean.TRUE);
-        noCounter.setWantCounterOffer(Boolean.FALSE);
+        // The trade has been declined and user chose to offer counter trade.
+        Trade counterTrade = yesCounter.offerCounterTrade();
 
-        // Actual testing here:
-        Boolean offeredCounter = yesCounter.getWantCounterOffer();
-        Boolean offeredCounterNo = noCounter.getWantCounterOffer();
-        assertEquals(Boolean.TRUE, offeredCounter);
-        assertEquals(Boolean.FALSE, offeredCounterNo);
-
-        Trade counterTrade = yesCounter.createCounterTrade();
-		ArrayList<Item> itemsCounter = counterTrade.getItemsTrading();
-        assertEquals(Boolean.TRUE, itemsCounter.contains(item1));
-        assertEquals(Boolean.TRUE, itemsCounter.contains(item2));
+        ArrayList<Item> itemsCounter = counterTrade.getItems();
+        assertTrue(itemsCounter.contains(item1));
+        assertTrue(itemsCounter.contains(item2));
     }
 }
 ```
