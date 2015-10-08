@@ -6,31 +6,18 @@
 |||
 |----:|-----|
 |Use Case| EditItemStatusInInventory|
-
 |Participating Actors| Owner|
-
 |Goal| remove, add or edit item status which in Inventory list. Status include name, quantity, quality, category and share or not share|
-
 |Trigger| Press the button Edit in Inventory activity|
-
-|Precondition:
-
+|Precondition:|
 |Postcondition| On success, the item added in inventory or changed name, quantity,quality category or move to share list|
-
 |Basic Flow|
-
 |1. In Inventory activity, owner press the Edit button|
-
 |2. The item list enter editable status and owner can edit the item status|
-
 |3. After edit item status, press button “Finish”|
-
 |4. Pop up a dialog, shows “Save” and “Cancel”. If choose Save, then save the changing for item status, otherwise give up the changing for item status|
-
 |Exceptions|
-
 |If owner changed the status with no different with previous status, then clicked “Save”. It could be replace the old status but with nothing changed|
-
 
 >**Use Case: ViewInventory**
 
