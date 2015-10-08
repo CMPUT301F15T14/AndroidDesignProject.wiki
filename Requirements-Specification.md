@@ -459,6 +459,23 @@ US04.08.01
 | Notes:                |                                                                                     |
 | Open Issues:          |                                                                                     |
 
+<u>Test:</u>
+``` Java
+public class BrowseAllTradesTest extends ActivityInstrumentationTestCase2 {
+    public void testBrowseAllTrades() {
+        User owner = new User();
+        Trade trade1 = new Trade();
+        Trade trade2 = new Trade();
+
+        trade1.setOwner(owner);
+        trade2.setBorrower(owner);
+
+        ArrayList<Trades> allTrades = owner.getAllTrades();
+        assertEquals(2, allTrades.size());
+    }
+}
+```
+
 **Suzanne does:**
 
 US04.09.01
