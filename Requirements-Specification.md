@@ -96,6 +96,19 @@ US02.03.01
 As an owner, I want to remove friends
 
 Task: An owner can remove his friends when he wants to. A dialog should pop up to reconfirm that he is removing the one he wants to.
+|----:|-----|
+|Use Case Name|Remove Friends|	
+|User Stories|US02.03.01|
+|Participating Actors|Owner|
+|Goal|Remove friends from friend list.|
+|Trigger|Remove Friend button|	
+|Precondition|Owner logged on|	
+|Postcondition|Owner removed his friend from his friend list.|
+|Basic Flow|
+1|Owner presses Remove friend button.|
+2|A pop up message appear for confirmation upon removal.|
+3|Owner confirm the removal.|
+4|Owner removes a friend successfully.|
 
 US02.04.01
 
