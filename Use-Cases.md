@@ -2,7 +2,6 @@
 
 ### Inventory
 
-***
 |||
 |----:|-----|
 |Use Case| EditItemStatusInInventory|
@@ -17,6 +16,7 @@
 3.|After edit item status, press button “Finish”|
 4.|Pop up a dialog, shows “Save” and “Cancel”. If choose Save, then save the changing for item status, otherwise give up the changing for item status|
 |Exceptions|If owner changed the status with no different with previous status, then clicked “Save”. It could be replace the old status but with nothing changed|
+
 
 >**Use Case: ViewInventory**
 
