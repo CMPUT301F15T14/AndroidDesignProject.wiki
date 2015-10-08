@@ -94,13 +94,20 @@ US01.05.01
 
 As an owner, I want to be able to categorize my inventory.
 
+Task: In inventory activity, add an attribute called "category". Whenever user add a new item, it will ask the user to fill in the "category" option by choosing one option from the menu. Also a function called ViewByCategory need to be implemented.
+
 US01.06.01
 
 As an owner, I want to be able to rate my items.
 
+Task: In the activity ItemViewDetails, need to implement ViewRating. In the inventory activity, need to add an attribute "rating". As a result, whenever the owner click the item in his inventory, he should be able to view 
+the rating of his item.
+
 US01.07.01
 
 As an owner, I want to be able to create a wish list for my inventory.
+
+Task: Create a new activity called mywishlist. The implementation will be almost identical to class inventory. 
 
 ## Friends
 
@@ -108,9 +115,13 @@ US02.01.01
 
 As an owner, I want to add friends.
 
+Task: An owner can search friends by his username and send him/ her friend request. If his friend approved the request, the owner will be added to his friend's friend list. 
+
 US02.02.01
 
 As an owner, I want to block unwanted followers.
+
+Task: An owner can block unwanted friend request by adding them to a block list. As a result, the blocked user cannot view the info of the owner, or sending him/her friend request.
 
 **Brigitte does:**
 
