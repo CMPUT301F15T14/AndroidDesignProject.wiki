@@ -102,9 +102,67 @@
 3.|Borrower clicks the search button.|
 4.|View shows up with friend's name, and information about the item searched.|
 
-
+|||
+|----:|-----|
+|Use Case| Search publicly shared items of friends.|
+|User Story|US03.02.01|
+|Participating Actors|Owner.|
+|Goal| Search for inventory items that are publicly shared.|
+|Trigger|Press friend's inventory button|
+|Precondition| Borrower logged on.|
+|Postcondition| On success, show a view displaying the publicly shared items that match the search field.|
+|Basic Flow| 
+1.|Borrower clicks search friends' inventories.|
+2.|Dialog appears, borrower enters the item in the text field.|
+3.|Borrower clicks the search button.|
+4.|View shows up with friend's name, and information about the item searched.|
 
 ### Trade with Friends
+
+|||
+|----:|-----|
+|Use Case| Offer a trade to a friend.|
+|User Story|US04.01.01|
+|Participating Actors|Borrower.|
+|Goal| Offer a trade to one of the borrower's friends. This includes information about the friend, the item wanted, and the item offered in exchange|
+|Trigger|Press trade button|
+|Precondition| Borrower logged on.|
+|Postcondition| On success, show a view confirming the trade is now pending.|
+|Basic Flow| 
+1.|Borrower clicks friends button.|
+2.|Then chooses a friend to offer a trade.|
+3.|Dialog shows up with text fields for item wanted, and item(s) offered in the trade.|
+4.|User clicks "make trade".|
+5.|Trade shows up in the "trades pending" panel|
+
+
+|||
+|----:|-----|
+|Use Case| Notification of trade to the owner.|
+|User Story|US04.02.01|
+|Participating Actors|Owner/Borrower.|
+|Goal| When a successful trade has been set, a notification is sent to the owner.|
+|Trigger|Press trade button|
+|Precondition| Borrower logged on.|
+|Postcondition| Notification panel is updated. |
+|Basic Flow| 
+1.|Borrower clicks "make trade"|
+2.|Notification is sent to the owner.|
+
+
+|||
+|----:|-----|
+|Use Case| Owner accepts or declines a trade.|
+|User Story|US04.03.01|
+|Participating Actors|Owner.|
+|Goal| When a notification has been sent, the owner can accept or deny the request for trade.|
+|Trigger|Press accept of deny button|
+|Precondition| Owner logged on.|
+|Postcondition| Trade is moved from pending trades view./list |
+|Basic Flow| 
+1.|Owner checks notification.|
+2.|Owner accepts or denies the request for trade.|
+3.|Trades pending view is then updated.|
 
 ### Photographs of Items
 
