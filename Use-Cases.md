@@ -148,7 +148,7 @@ List all items with the details.(Detail includes name , quantity, quality, categ
 3|System uploads Photo|
 4|Owner confirms and saves Item Details|
 |Exceptions| 
-3.|If User's chosen Photo is too large|
+3.|If Owner's chosen Photo is too large|
 3.1|System displays a warning|
 3.2|System returns to Step 2|
 |Qualities|
@@ -177,7 +177,7 @@ List all items with the details.(Detail includes name , quantity, quality, categ
 |Constraints|
 |Includes|
 |Extends|
-|Related Artifacts| US06.01.01, US06.02.01, US06.04.01|
+|Related Artifacts| US06.03.01|
 |Notes|
 |Open Issues|
 
