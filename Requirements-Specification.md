@@ -1,5 +1,19 @@
-[From this page](https://eclass.srv.ualberta.ca/mod/page/view.php?id=1646330) 
+[From eclass](https://eclass.srv.ualberta.ca/mod/page/view.php?id=1646330) 
 
+---
+[Inventory](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Requirements-Specification#inventory)
+
+[Friends](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Requirements-Specification#friends)
+
+[Browse Search Inventories of Friends](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Requirements-Specification#browse-search-inventories-of-friends)
+
+[Trade With Friends](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Requirements-Specification#trade-with-friends)
+
+[Photographs of Items](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Requirements-Specification#photographs-of-items)
+
+[Offline Behaviour](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Requirements-Specification#offline-behaviour)
+
+---
 ## Inventory
 
 **Andy does:**
