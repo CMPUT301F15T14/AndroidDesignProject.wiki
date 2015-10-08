@@ -146,6 +146,16 @@ Task: An owner can remove his friends when he wants to. A dialog should pop up t
 3|Owner confirm the removal.|
 4|Owner removes a friend successfully.|
 
+```Java
+public class RemoveFriend extends ActivityInstrumentationTestCase2 {
+	public void testRemoveFriends() {
+		Friend friend = new Friend();
+		friend.removeFriend();
+		assertNull(friend);
+	}
+}
+```
+
 US02.04.01
 
 As an owner or borrower, I will have a profile where by my contact information and city are recorded.
@@ -167,6 +177,16 @@ Task: A page for owner or borrower to complete their contact information and cit
 3|Owner adds his contact information and city.|
 4|Owner add his profile successfully.|
 
+```Java
+public class RemoveFriend extends ActivityInstrumentationTestCase2 {
+	public void testRemoveFriends() {
+		Friend friend = new Friend();
+		friend.removeFriend();
+		assertNull(friend);
+	}
+}
+```
+
 US02.05.01
 
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
@@ -180,7 +200,7 @@ Task: A page to view one's profile, if two of them are friends. Not know if two 
 |Participating Actors|Owner or borrower|
 |Goal|View someone's profile.|
 |Trigger|Long click on owner or borrower|	
-|Precondition|Owner or borrower logged on|	
+|Precondition|Owner or borrower logged on, owner or borrower has profile.|	
 |Postcondition|Device shows someone's profile on the screen.|
 |Basic Flow|
 1|Owner or borrower long clicks someone.|
@@ -208,6 +228,17 @@ Task: A page for filtering inventories from all friends.
 2|Borrower enter Search Page.|
 3|Borrower types in searching criteria.|
 4|Search results displayed on the screen.|
+
+```Java
+public class SearchInventory extends ActivityInstrumentationTestCase2 {
+	public void testSearchInventory() {
+		InventoryList inventoryList = new InventoryList();
+                Inventory inventory = new Inventory();
+                inventoryList.addInventory("test");
+		assertEquals(inventoryList[0], "test");
+	}
+}
+```
 
 US03.01.02
 
