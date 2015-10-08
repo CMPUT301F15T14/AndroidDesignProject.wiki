@@ -169,7 +169,7 @@ Task: A page for owner or borrower to complete their contact information and cit
 |Participating Actors|Owner|
 |Goal|Add his contact information and city.|
 |Trigger|Add Profile Button|	
-|Precondition|Owner logged on|	
+|Precondition|Owner logged on, he has friends in his friend list.|	
 |Postcondition|Owner adds his contact information and city.|
 |Basic Flow|
 1|Owner presses Add Profile button.|
@@ -178,11 +178,11 @@ Task: A page for owner or borrower to complete their contact information and cit
 4|Owner add his profile successfully.|
 
 ```Java
-public class RemoveFriend extends ActivityInstrumentationTestCase2 {
-	public void testRemoveFriends() {
-		Friend friend = new Friend();
-		friend.removeFriend();
-		assertNull(friend);
+public class AddProfile extends ActivityInstrumentationTestCase2 {
+	public void testAddFriends() {
+		Profile profile = new Profile();
+                profile.addProfile("test");
+		assertProfile("test", profile);
 	}
 }
 ```
@@ -205,6 +205,18 @@ Task: A page to view one's profile, if two of them are friends. Not know if two 
 |Basic Flow|
 1|Owner or borrower long clicks someone.|
 2|Device shows someone's profile on the screen.|
+
+```Java
+public class GetFriendProfile extends ActivityInstrumentationTestCase2 {
+	public void testGetFriendProfile() {
+		Friend friend = new Friend();
+                friend.addFriend("test");
+                friend.addProfile("Hi");
+		friend.getFriendProfile("test");
+		assertEquals("Hi",friend.getFriendProfile("test"));
+	}
+}
+```
 
 ## Browse Search Inventories of Friends
 
@@ -261,6 +273,17 @@ Task: An option for filtering inventories from all friends by category.
 2|Borrower enter Search Page.|
 3|Borrower search according to category.|
 4|Search results displayed on the screen.|
+
+```Java
+public class SearchByCategory extends ActivityInstrumentationTestCase2 {
+	public void testSearchByCategory() {
+		InventoryList inventoryList = new InventoryList();
+                Inventory inventory = new Inventory();
+                inventoryList.addInventoryCategory("test");
+		assertEquals(inventoryList[0], "test");
+	}
+}
+```
 
 **Aaron does:**
 
