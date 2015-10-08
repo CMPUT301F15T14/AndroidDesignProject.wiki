@@ -106,7 +106,11 @@ As an owner, I want to be able to create a wish list for my inventory.
 
 US02.01.01
 
+As an owner, I want to add friends.
+
 US02.02.01
+
+As an owner, I want to block unwanted followers.
 
 **Brigitte does:**
 
