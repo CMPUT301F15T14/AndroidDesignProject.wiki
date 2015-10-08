@@ -215,6 +215,22 @@ As an borrower, I want to search/browse the inventories of my friends by categor
 
 Task: An option for filtering inventories from all friends by category.
 
+|||
+|----:|-----|
+|Use Case Name|Search Inventories By Category|	
+|User Stories|US03.01.02|
+|Related User Stories|US03.01.01|
+|Participating Actors|Borrower|
+|Goal|Search for inventories by category.|
+|Trigger|Search button|	
+|Precondition|Borrower logged on|	
+|Postcondition|Device shows search results on the screen.|
+|Basic Flow|
+1|Borrower clicks Search button.|
+2|Borrower enter Search Page.|
+3|Borrower search according to category.|
+4|Search results displayed on the screen.|
+
 **Aaron does:**
 
 US03.01.03
