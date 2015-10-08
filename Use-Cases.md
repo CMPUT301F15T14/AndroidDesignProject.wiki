@@ -87,6 +87,23 @@
 
 ### Browse Search Inventories of Friends
 
+|||
+|----:|-----|
+|Use Case| Search/browse friends' inventories via textual search|
+|User Story|US03.01.03|
+|Participating Actors| Borrower.|
+|Goal| Search inventories of all friends. Return to a view of all the items that match, including the names of the owner and the item searched.|
+|Trigger|Press friend's inventory button|
+|Precondition| Borrower logged on.|
+|Postcondition| On success, show a view of the items that match the search.|
+|Basic Flow| 
+1.|Borrower clicks search friends' inventories.|
+2.|Dialog appears, borrower enters the item in the text field.|
+3.|Borrower clicks the search button.|
+4.|View shows up with friend's name, and information about the item searched.|
+
+
+
 ### Trade with Friends
 
 ### Photographs of Items
