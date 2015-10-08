@@ -96,7 +96,7 @@ US02.03.01
 As an owner, I want to remove friends
 
 Task: An owner can remove his friends when he wants to. A dialog should pop up to reconfirm that he is removing the one he wants to.
-###
+
 |||
 |----:|-----|
 |Use Case Name|Remove Friends|	
