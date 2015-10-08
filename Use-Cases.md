@@ -80,7 +80,20 @@
 3.|After edit or modify this item, pop up a dialog to show that “Save the edit/modify”. Click “Yes”, it will save this item on the list, otherwise, it will give up the editing or modifying| 
 |Exceptions| remove action cannot be done if there is no item in inventory. If owner added an exist item in inventory,  this item will not on the list and only change the number of quantity for this item|
 
-
+|||
+|----:|-----|
+|Use Case Name|AddCategory| 
+|User Stories|US01.05.01|
+|Participating Actors|Owner|
+|Goal|Name the category of items which is in Inventory list.|
+|Trigger|Edit Button in Inventory activity| 
+|Precondition|Owner logged on; Item in the inventory list.| 
+|Postcondition|On success, the item changed category.|
+|Basic Flow|
+1.|In Inventory activity, owner press the Edit button.|
+2.|In the category column, pops up a number of category names.|
+3.|Owner confirm by pressing "Finish" button.|
+|Exceptions|Owner did not choose any option from the list. System will name it as "unknown" by default.|
 
 
 ### Friends
