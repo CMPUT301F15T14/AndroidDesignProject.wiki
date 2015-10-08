@@ -194,6 +194,21 @@ As an borrower, I want to search the inventories of my friends.
 
 Task: A page for filtering inventories from all friends.
 
+|||
+|----:|-----|
+|Use Case Name|Search Inventories|	
+|User Stories|US03.01.01|
+|Participating Actors|Borrower|
+|Goal|Search for inventories.|
+|Trigger|Search button|	
+|Precondition|Borrower logged on|	
+|Postcondition|Device shows search results on the screen.|
+|Basic Flow|
+1|Borrower clicks Search button.|
+2|Borrower enter Search Page.|
+3|Borrower types in searching criteria.|
+4|Search results displayed on the screen.|
+
 US03.01.02
 
 As an borrower, I want to search/browse the inventories of my friends by category.
