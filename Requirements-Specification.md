@@ -191,6 +191,30 @@ A dialogue or similar, asking whether user wants to offer a counter trade or not
 If so then a view showing the counter trade should emerge: showing all the declined-trade items in the view.
 *Concern: Not yet testing if current user is owner or not.
 
+| Use Cases             | Descriptions                                                                                                      |
+|----------------------:|-------------------------------------------------------------------------------------------------------------------|
+| US04.04.01            | As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade. |
+| Use Case Name:        | CounterTrade                                                                                                      |
+| Participating Actors: | Owner                                                                                                             |
+| Goal:                 | Offering a counter trade.                                                                                         |
+| Trigger:              | Declining a trade.                                                                                                |
+| Precondition:         | Owner has a pending trade.                                                                                        |
+| Postcondition:        | On success, owner creates a counter trade.                                                                        |
+| Basic Flow:           |                                                                                                                   |
+| 1                     | User Declined trade                                                                                               |
+| 2                     | System prompts if user wants to offer a counter trade                                                             |
+| 3                     | User accepts to make a counter offer.                                                                             |
+| 4                     | System presents the counter trade screen.                                                                         |
+| Exceptions:           |                                                                                                                   |
+| 3                     | User declines to make a counter offer.                                                                            |
+| Qualities:            | Initialized with the items of the declined trade.                                                                 |
+| Constraints:          |                                                                                                                   |
+| Includes:             |                                                                                                                   |
+| Extends:              |                                                                                                                   |
+| Related Artifacts:    | US04.03.01                                                                                                        |
+| Notes:                |                                                                                                                   |
+| Open Issues:          |                                                                                                                   |
+
 <u>Test:</u>
 ``` Java
 public class CounterOfferTest extends ActivityInstrumentationTestCase2 {
@@ -231,6 +255,33 @@ As a borrower or owner, when composing a trade or counter-trade I can edit the t
 <u>Task:</u>
 On the composing screen you have the list of items or spots indicating that items can go there, and you can add or remove items in this trade.
 
+| Use Cases             | Descriptions                                                                                  |
+|----------------------:|-----------------------------------------------------------------------------------------------|
+| US04.05.01            | As a borrower or owner, when composing a trade or counter-trade I can edit the trade.         |
+| Use Case Name:        | EditTrade                                                                                     |
+| Participating Actors: | Borrower, Owner                                                                               |
+| Goal:                 | Editing the trade or counter-trade                                                            |
+| Trigger:              | Owner or Borrower composes a trade or counter-trade                                           |
+| Precondition:         |                                                                                               |
+| Postcondition:        | On success, the composed trade or counter-trade has been edited.                              |
+| Basic Flow:           |                                                                                               |
+| 1                     | Owner or Borrower creates a trade or counter-trade                                            |
+| 2                     | System displays a trade or counter-trade that has editable content.                           |
+| 3                     | Owner or Borrower edits  the trade's details                                                  |
+| 4                     | The trade has been edited and contains the new information.                                   |
+| Exceptions:           |                                                                                               |
+| 4                     | The Owner or Borrower cancels editing.                                                        |
+| 4.1                   | System prompts to confirm if it should be canceled.                                           |
+| 4.2                   | Owner or Borrower confirms cancel.                                                            |
+| 4.3                   | The trade retains it's old information                                                        |
+| Qualities:            |                                                                                               |
+| Constraints:          |                                                                                               |
+| Includes:             |                                                                                               |
+| Extends:              |                                                                                               |
+| Related Artifacts:    | US04.06.01                                                                                    |
+| Notes:                | Confirm with customer if editing means the ability of adding and removing items to the trade. |
+| Open Issues:          |                                                                                               |
+
 <u>Test:</u>
 ``` Java
 public class EditTradeTest extends ActivityInstrumentationTestCase2 {
@@ -266,6 +317,33 @@ As a borrower, when composing a trade or counter-trade I can delete the trade
 <u>Task:</u>
 On the composing screen you have an option to delete this trade.
 
+| Use Cases             | Descriptions                                                                     |
+|----------------------:|----------------------------------------------------------------------------------|
+| US04.06.01            | As a borrower, when composing a trade or counter-trade I can delete the trade    |
+| Use Case Name:        | RemoveTrade                                                                      |
+| Participating Actors: | Borrower                                                                         |
+| Goal:                 | Remove a trade or counter-trade                                                  |
+| Trigger:              | Borrower chooses an options to remove the composed trade.                        |
+| Precondition:         | Borrower composes a trade or counter-trade and is editing it.                    |
+| Postcondition:        | On success, the trade has been deleted.                                          |
+| Basic Flow:           |                                                                                  |
+| 1                     | Borrower creates a trade or counter-trade                                        |
+| 2                     | System displays a trade or counter-trade that has editable content.              |
+| 3                     | Borrower selects the remove trade option                                         |
+| 4                     | System promts to confirm with Borrower for deletion.                             |
+| 5                     | Borrower confirms deletion                                                       |
+| 6                     | Trade is deleted.                                                                |
+| Exceptions:           |                                                                                  |
+| 5                     | Borrower cancels deletion.                                                       |
+| 5.1                   | System returns to displaying a trade or counter-trade that has editable content. |
+| Qualities:            |                                                                                  |
+| Constraints:          |                                                                                  |
+| Includes:             |                                                                                  |
+| Extends:              | EditTrade                                                                        |
+| Related Artifacts:    | US04.05.01                                                                       |
+| Notes:                |                                                                                  |
+| Open Issues:          |                                                                                  |
+
 <u>Test:</u>
 ``` Java 
 public class DeleteTradeTest extends ActivityInstrumentationTestCase2 {
@@ -282,6 +360,35 @@ As an owner, if I accept a trade both parties will be emailed all trade and item
 
 <u>Task:</u>
 When the owner pressed accept, a view appears and should ask the owner to put comment in how to continue on with the trade. And another button to send off the email.
+
+| Use Cases             | Descriptions                                                                     |
+|----------------------:|----------------------------------------------------------------------------------|
+| US04.07.01            | As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade. |
+| Use Case Name:        | AcceptTrade                                                                                                                                                                       |
+| Participating Actors: | Owner                                                                                                                                                                             |
+| Goal:                 | Both parties will be emailed with all trade and item information relevant to the trade, and owners comments.                                                                      |
+| Trigger:              | The trade is accepted by the owner                                                                                                                                                |
+| Precondition:         | The owner has the trade pending. And both parties' profile have an email address!                                                                                                 |
+| Postcondition:        | On success, both parties are emailed with all trade and item information relevant to the trade, and owners comments.                                                              |
+| Basic Flow:           |                                                                                                                                                                                   |
+| 1                     | Owner accepted the trade.                                                                                                                                                         |
+| 2                     | System prompts owner to add comments on how to continue on with the trade.                                                                                                        |
+| 3                     | Owner enters comments                                                                                                                                                             |
+| 4                     | System shows the comment and prompts to confirm if this is indeed the correct message.                                                                                            |
+| 5                     | Owner confirms                                                                                                                                                                    |
+| 6                     | System adds all the relevant information and the comments to the message and sends it off.                                                                                        |
+| Exceptions:           |                                                                                                                                                                                   |
+| 5                     | Owner unconfirms                                                                                                                                                                  |
+| 5.1                   | System returns to step 2                                                                                                                                                          |
+| 6                     | Owner is offline.                                                                                                                                                                 |
+| 6.1                   | System stores the information and pushes it online once the owner gets connectivity.                                                                                              |
+| Qualities:            |                                                                                                                                                                                   |
+| Constraints:          |                                                                                                                                                                                   |
+| Includes:             |                                                                                                                                                                                   |
+| Extends:              |                                                                                                                                                                                   |
+| Related Artifacts:    | US02.04.01, US04.03.01, US09.01.01                                                                                                                                                |
+| Notes:                |                                                                                                                                                                                   |
+| Open Issues:          |                                                                                                                                                                                   |
 
 <u>Test:</u>
 ``` Java
@@ -313,6 +420,30 @@ public class AcceptTradeTest extends ActivityInstrumentationTestCase2 {
 }
 ```
 US03.08.01
+
+
+| Use Cases             | Descriptions                                                                     |
+|----------------------:|----------------------------------------------------------------------------------|
+| US04.08.01            | As an owner or borrower, I can browse all past and current trades involving me.     |
+| Use Case Name:        | BrowseAllTrades                                                                     |
+| Participating Actors: | Owner, Borrower                                                                     |
+| Goal:                 | Browsing all past and current trades involving the Owner/Borrower.                  |
+| Trigger:              | The option of Browse All Trades was selected                                        |
+| Precondition:         |                                                                                     |
+| Postcondition:        | On success, all past and current trades involving the Owner/Borrower are displayed. |
+| Basic Flow:           |                                                                                     |
+| 1                     | Owner/Borrower selects the option to Browse All Trades                              |
+| 2                     | System displays all current and past trades involving the Owner/Borrower            |
+| Exceptions:           |                                                                                     |
+| 2                     | The Owner or Borrower doesn't have any current or past trades.                      |
+| 2.1                   | The system displays a message that the Owner or Borrower never did any trades.      |
+| Qualities:            |                                                                                     |
+| Constraints:          |                                                                                     |
+| Includes:             |                                                                                     |
+| Extends:              |                                                                                     |
+| Related Artifacts:    | US04.09.01                                                                          |
+| Notes:                |                                                                                     |
+| Open Issues:          |                                                                                     |
 
 **Suzanne does:**
 
