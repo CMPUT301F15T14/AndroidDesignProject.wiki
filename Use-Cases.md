@@ -4,6 +4,7 @@
 
 ***
 
+>**EditItemStatusInInventory**
 Use Case Name:  EditItemStatusInInventory
 
 Participating Actors: Owner
@@ -26,7 +27,7 @@ Exceptions:
 If owner changed the status with no different with previous status, then clicked “Save”. It could be replace the old status but with nothing changed.
 
 
-
+>**EditItemStatusInInventory**
 Use Case Name: ViewInventory.
 
 Participating Actors: Owner.
