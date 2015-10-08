@@ -118,11 +118,39 @@ As an owner or borrower, I will have a profile where by my contact information a
 
 Task: A page for owner or borrower to complete their contact information and city. Then save their information.
 
+|||
+|----:|-----|
+|Use Case Name|Add Profile|	
+|User Stories|US02.04.01|
+|Participating Actors|Owner|
+|Goal|Add his contact information and city.|
+|Trigger|Add Profile Button|	
+|Precondition|Owner logged on|	
+|Postcondition|Owner adds his contact information and city.|
+|Basic Flow|
+1|Owner presses Add Profile button.|
+2|Owner enters the add profile page.|
+3|Owner adds his contact information and city.|
+4|Owner add his profile successfully.|
+
 US02.05.01
 
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 
 Task: A page to view one's profile, if two of them are friends. Not know if two of them are not friend but they knew each other counts?
+
+|||
+|----:|-----|
+|Use Case Name|View Profile|	
+|User Stories|US02.05.01|
+|Participating Actors|Owner or borrower|
+|Goal|View someone's profile.|
+|Trigger|Long click on owner or borrower|	
+|Precondition|Owner or borrower logged on|	
+|Postcondition|Device shows someone's profile on the screen.|
+|Basic Flow|
+1|Owner or borrower long clicks someone.|
+2|Device shows someone's profile on the screen.|
 
 ## Browse Search Inventories of Friends
 
