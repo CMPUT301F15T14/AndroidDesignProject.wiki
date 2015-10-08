@@ -25,7 +25,7 @@ System
 > The underlying code that makes the app work.
 
 Trade:
->the act of exchanging one thing for another [Source](http://www.merriam-webster.com/dictionary/trade); in particular, an agreement in which two Users agree on the exchange of two Items
+>the act of exchanging one thing for another [Source](http://www.merriam-webster.com/dictionary/trade); in particular, an agreement in which two Users agree on the exchange of two games.
 
 User: 
 >a person who uses a computer or network service. [Source](https://en.wikipedia.org/wiki/User_%28computing%29); in particular, a person who uses our application
