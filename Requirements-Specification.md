@@ -92,10 +92,15 @@ Task: In inventory activity, button Edit is for edit items, like change quantity
 
 US01.05.01
 
+As an owner, I want to be able to categorize my inventory.
+
 US01.06.01
+
+As an owner, I want to be able to rate my items.
 
 US01.07.01
 
+As an owner, I want to be able to create a wish list for my inventory.
 
 ## Friends
 
