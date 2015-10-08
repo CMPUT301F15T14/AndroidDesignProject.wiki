@@ -174,15 +174,15 @@ US03.02.01
 
 ## Trade with Friends
 
-US03.01.01
+US04.01.01
 
-US03.02.01
+US04.02.01
 
-US03.03.01
+US04.03.01
 
 **Ryan does:**
 
-US03.04.01
+US04.04.01
 
 As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
 
@@ -248,7 +248,7 @@ public class CounterOfferTest extends ActivityInstrumentationTestCase2 {
     }
 }
 ```
-US03.05.01
+US04.05.01
 
 As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
 
@@ -310,7 +310,7 @@ public class EditTradeTest extends ActivityInstrumentationTestCase2 {
 	}
 }
 ```
-US03.06.01
+US04.06.01
 
 As a borrower, when composing a trade or counter-trade I can delete the trade
 
@@ -354,7 +354,7 @@ public class DeleteTradeTest extends ActivityInstrumentationTestCase2 {
 	}
 }
 ```
-US03.07.01
+US04.07.01
 
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 
@@ -419,7 +419,7 @@ public class AcceptTradeTest extends ActivityInstrumentationTestCase2 {
     }
 }
 ```
-US03.08.01
+US04.08.01
 
 
 | Use Cases             | Descriptions                                                                     |
@@ -447,7 +447,7 @@ US03.08.01
 
 **Suzanne does:**
 
-US03.09.01
+US04.09.01
 
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 
