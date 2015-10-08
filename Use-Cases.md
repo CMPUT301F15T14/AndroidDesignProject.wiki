@@ -21,6 +21,7 @@
 |||
 |----:|-----|
 |Use Case| ViewInventory|
+|User Story|US01.02.01|
 |Participating Actors| Owner|
 |Goal| View items in inventory and items’ details|
 |Trigger|Press Inventory button|
@@ -35,6 +36,7 @@
 |||
 |----:|-----|
 |Use Case| ViewEachItemInInventory|
+|User Story|US01.03.01|
 |Participating Actors| Owner|
 |Goal| View each item and it’s detail(s) in inventory|
 |Trigger| Press item which owner want to view|
@@ -49,6 +51,7 @@
 |||
 |----:|-----|
 |Use Case| ItemListsInInventory|
+|User Story|US01.03.01|
 |Participating Actors| Owner|
 |Goal|  Owner has 2 lists of item in inventory, one for public and another for private. The one for public could be shareable or non-shareable. Another for private could be for trade or non-trade|
 |Trigger| Two button in Inventory view. One named “Public Item” and another named “Private Item”. Press “Public Item” and enter public item list to view public items. Or press “Private Item” and enter private item list to view private item list to view private items| 
@@ -65,6 +68,7 @@
 |||
 |----:|-----|
 |Use Case| EditNModifyItemInInventory|
+|User Story|US01.04.01|
 |Participating Actors| Owner|
 |Goal| Edit and modify these items which in inventory|
 |Trigger| Edit button in Inventory view|
