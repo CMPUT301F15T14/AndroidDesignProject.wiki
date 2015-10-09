@@ -1,1 +1,1 @@
-WIP
+User stories can be found in /doc in file called "User Stories Complete.pdf".
