@@ -112,7 +112,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|createWishlist| 
+|Use Case Name|addToWishlist| 
 |User Stories|US01.06.01|
 |Participating Actors|Owner|
 |Goal|Create a wish list for the owner for his/her expected items.|
