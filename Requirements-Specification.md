@@ -397,9 +397,58 @@ public class SearchByCategory extends ActivityInstrumentationTestCase2 {
 **Aaron does:**
 
 US03.01.03
+```Java
+public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
+    public void testSearchItemsOfFriends() {
+// Item to search for
+Item searchItem = new Item();
 
+// User objects
+User u = new User();
+User u1 = new User();
+
+// Adding item to user inventory
+u.addItem(searchItem);
+u1.addItem(searchItem);
+
+	// user searching
+	User searching = new User();
+	
+	// user search for item searchitem, returns list of users who have item in their inventory
+	assertTrue(searching.searchForItem(searchItem), {u, u1});
+    }
+}
+```
 US03.02.01
 
+```Java
+ActivityInstrumentationTestCase2 {
+    public void testSearchPubliclySharedItemsOfFriends() {
+// public user items
+Inventory i = new Inventory();
+
+// item objects
+Item item1 = new Item();
+Item Item2 = new Item();
+
+//User objects
+User u = new User();
+User u1 = new User();
+
+// add item to inventory
+i.add(item1, u);
+i.add(item2, u1);
+
+// user searching
+	User searching = new User();
+
+// Tests
+assertTrue(searching.items(u), item1);
+assertTrue(searching.items(u1), item2);		
+    }
+}
+
+```
 ## Trade with Friends
 
 US04.01.01
