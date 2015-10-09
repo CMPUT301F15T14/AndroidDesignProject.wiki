@@ -163,6 +163,8 @@
 3|A prompt asks for confirmatin|
 4|Owner removes a friend successfully.||
 
+|||
+|----:|-----|
 |Use Case Name|2.4 EditProfile|	
 |User Stories|US02.04.01|
 |Participating Actors|All Users|
