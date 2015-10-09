@@ -82,8 +82,25 @@
 
 |||
 |----:|-----|
-|Use Case Name|1.6 AddCategory| 
+|Use Case Name|deleteItem| 
 |User Stories|US01.05.01|
+|Participating Actors|Owner|
+|Goal|Delete the selected items.|
+|Trigger|Edit Button in Inventory activity| 
+|Precondition|Owner logged on; Item in the inventory list.| 
+|Postcondition|On success, the item will be deleted.|
+|Basic Flow|
+1.|In Inventory activity, owner press the Edit button.|
+2.|Owner click the item he wish to delete.|
+3.|Owner pressing "Delete" button.|
+4.|Followed by a prompt asking the owner if he wants to delete the item.|
+5.|User press "Yes" button.|
+|Exceptions||
+
+|||
+|----:|-----|
+|Use Case Name|1.6 AddCategory| 
+|User Stories|US01.06.01|
 |Participating Actors|Owner|
 |Goal|Name the category of items which is in Inventory list.|
 |Trigger|Edit Button in Inventory activity| 
@@ -95,20 +112,7 @@
 3.|Owner confirm by pressing "Finish" button.|
 |Exceptions|Owner did not choose any option from the list. System will name it as "unknown" by default.|
 
-|||
-|----:|-----|
-|Use Case Name|1.7 rateItem| 
-|User Stories|US01.06.01|
-|Participating Actors|Owner|
-|Goal|Rate the items in Inventory list.|
-|Trigger|Rate Button in Inventory activity| 
-|Precondition|Owner logged on; Item in the inventory list.| 
-|Postcondition|On success, the item changed rating.|
-|Basic Flow|
-1.|In Inventory activity, owner press the Rate button.|
-2.|Poped up a window, asking user to leave the rating from 1 to 5.|
-3.|Owner confirm by pressing "Confirm" button.|
-|Exceptions||
+
 
 |||
 |----:|-----|
