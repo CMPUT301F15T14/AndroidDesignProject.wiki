@@ -102,7 +102,7 @@
 
 |||
 |----:|-----|
-|Use Case| Search/browse friends' inventories via textual search|
+|Use Case| TextualSearchOfInventories|
 |User Story|US03.01.03|
 |Participating Actors| Borrower.|
 |Goal| Search inventories of all friends. Return to a view of all the items that match, including the names of the owner and the item searched.|
@@ -117,7 +117,7 @@
 
 |||
 |----:|-----|
-|Use Case| Search publicly shared items of friends.|
+|Use Case| PublicSearchOfSharedItems.|
 |User Story|US03.02.01|
 |Participating Actors|Owner.|
 |Goal| Search for inventory items that are publicly shared.|
@@ -134,7 +134,7 @@
 
 |||
 |----:|-----|
-|Use Case| Offer a trade to a friend.|
+|Use Case| TradeOffer.|
 |User Story|US04.01.01|
 |Participating Actors|Borrower.|
 |Goal| Offer a trade to one of the borrower's friends. This includes information about the friend, the item wanted, and the item offered in exchange|
@@ -151,7 +151,7 @@
 
 |||
 |----:|-----|
-|Use Case| Notification of trade to the owner.|
+|Use Case| NotificationOfTrade.|
 |User Story|US04.02.01|
 |Participating Actors|Owner/Borrower.|
 |Goal| When a successful trade has been set, a notification is sent to the owner.|
@@ -165,7 +165,7 @@
 
 |||
 |----:|-----|
-|Use Case| Owner accepts or declines a trade.|
+|Use Case| OwnerAcceptOrDenyTrade.|
 |User Story|US04.03.01|
 |Participating Actors|Owner.|
 |Goal| When a notification has been sent, the owner can accept or deny the request for trade.|
