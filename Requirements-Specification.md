@@ -175,24 +175,6 @@ public class InventoryTest extends ActivityInstrumentationTestCase2{
 }
 ```
 
-US01.07.01
-
-As an owner, I want to be able to create a wish list for my inventory.
-
-Task: Create a new activity called mywishlist. The implementation will be almost identical to class inventory. 
-
-Testing:
-```Java
-public class InventoryTest extends ActivityInstrumentationTestCase2{
-
-    public void wishListTest(){
-        Item item1= new Item();
-        ItemList wishList=new ItemList();
-        wishList.addItem(item1);
-        assertTrue(wishList.contain(item1));
-    }
-}
-```
 
 ## Friends
 
