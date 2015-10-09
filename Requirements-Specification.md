@@ -431,7 +431,7 @@ public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
         u.addItem(searchItem);
         u1.addItem(searchItem);
 
-	// user searching
+        // user searching
         User searching = new User();
 	
         // user search for item searchitem, returns list of users who have item in their inventory
