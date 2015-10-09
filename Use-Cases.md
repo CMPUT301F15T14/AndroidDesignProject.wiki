@@ -4,19 +4,18 @@
 
 |||
 |----:|-----|
-|Use Case| 1.1 EditItemStatusInInventory|
+|Use Case| 1.1 AddItemToInventory|
 |User Story|US01.01.01|
 |Participating Actors| Owner|
-|Goal| remove, add or edit item status which in Inventory list. Status include name, quantity, quality, category and share or not share|
-|Trigger| Press the button Edit in Inventory activity|
+|Goal| Add a game to my inventory. |
+|Trigger| Press "add item" from user profile edit menu. |
 |Precondition:|
-|Postcondition| On success, the item changed name, quantity,quality category or move to share list|
+|Postcondition| On success, we are given an activity to add a new item to the inventory alongside relevant information.|
 |Basic Flow|
-1.|In Inventory activity, owner press the Edit button|
-2.|The item list enter editable status and owner can edit the item status|
-3.|After edit item status, press button “Finish”|
-4.|Pop up a dialog, shows “Save” and “Cancel”. If choose Save, then save the changing for item status, otherwise give up the changing for item status|
-|Exceptions|If owner changed nothing with one item, but clicked “Save”. It could be replace the old status but with nothing changed|
+1.|In profile activity, owner press the Edit button|
+2.|A new screen pops up with fields for title, console, condition, photo, listed, and additional information.|
+3.|When done editing, press "Create Item"|
+|Exceptions|  |
 
 |||
 |----:|-----|
@@ -24,13 +23,13 @@
 |User Story|US01.02.01|
 |Participating Actors| Owner|
 |Goal| View items in inventory and items’ details|
-|Trigger|Press Inventory button|
-|Precondition| Inventory activity exist|
-|Postcondition| On success, list all items and its’ details. Detail includes name, quantity, quality, category and shareable or non-shareable|
+|Trigger|Press Inventory button on home screen.|
+|Precondition| |
+|Postcondition| On success, new activity lists all the user's games.|
 |Basic Flow| 
-1.|Owner press Inventory button.|
-2.|Enter Inventory activity List all items with the details.(Detail includes name , quantity, quality, category and shareable)|
-|Exceptions| Detail doesn’t show if there is no item in inventory|
+1.|Owner press My Inventory button.|
+2.|Inventory activity lists all games owned by the user.|
+|Exceptions|  |
 
 
 |||
@@ -38,56 +37,56 @@
 |Use Case| 1.3 ViewEachItemInInventory|
 |User Story|US01.03.01|
 |Participating Actors| Owner|
-|Goal| View each item and it’s detail(s) in inventory|
-|Trigger| Press item which owner want to view|
-|Precondition| item must be exist in inventory|
-|Postcondition| On success, entering a new activity, and this view shows the item detail(s). Details include name, quantity, quality, category and shareable|
+|Goal| View an item and its details|
+|Trigger| Press an item in the inventory list|
+|Precondition|  |
+|Postcondition| On success, we get a new view that shows the item name, picture and any provided details.|
 |Basic Flow|
-1.|In inventory, owner press item which need to view.|
+1.|In inventory, owner presses an item.|
 2.|Enter a new view, list details about this item. Item’s name is the view’s name.|
-|Exceptions| no item in inventory.|
+|Exceptions|  |
 
 
 |||
 |----:|-----|
-|Use Case| 1.4 ItemListsInInventory|
+|Use Case| 1.4 FlagItemAsNotListed |
 |User Story|US01.03.01|
 |Participating Actors| Owner|
-|Goal|  Owner has 2 lists of item in inventory, one for public and another for private. The one for public could be shareable or non-shareable. Another for private could be for trade or non-trade|
-|Trigger| Two button in Inventory view. One named “Public Item” and another named “Private Item”. Press “Public Item” and enter public item list to view public items. Or press “Private Item” and enter private item list to view private item list to view private items| 
+|Goal|  In the edit screen for an item, the owner can flag it as "not listed" such that other users do not see it but it can still be used for trades.|
+|Trigger| Owner click the "Not listed" checkbox in the edit screen for an item.| 
 |Precondition:|
-|Postcondition| On success, two lists show different items for different group users(some user is public and friends of owner could be identity as private user)|
+|Postcondition| On success, the flagged item is no longer visible to other users.|
 |Basic Flow|
-1.|In inventory view.|
-2.|Press “Public Item” and enter public item list and it shows the items which can use as share and could be viewed by all users in this app|
-3.|Back to inventory view.|
-4.|Press “Private Item” and enter private item list and it shows the items which can use as trade and only could be viewed by owner or owner’s friends in this app|
+1.|User presses My Inventory on home screen.|
+2.|User selects an item and presses edit.|
+3.|User checks the "not listed" flag and saves changes.|
+4.|That item is no longer visible to other users. |
 |Exceptions|
 
 
 |||
 |----:|-----|
-|Use Case| 1.5 EditNModifyItemInInventory|
+|Use Case| 1.5 EditModifyItemInInventory|
 |User Story|US01.04.01|
 |Participating Actors| Owner|
-|Goal| Edit and modify these items which in inventory|
-|Trigger| Edit button in Inventory view|
-|Precondition| For removing, item must be exist in inventory|
-|Postcondition| On success, items in inventory can be removed or added in inventory|
+|Goal| Edit and modify items in my inventory.|
+|Trigger| Edit button pressed item view|
+|Precondition| |
+|Postcondition| On success, item's details will be changed according to the edits made.|
 |Basic Flow|
-1.|Enter Inventory view|
-2.|Press “Edit” button to remove one item or add one new item into inventory|
-3.|After edit or modify this item, pop up a dialog to show that “Save the edit/modify”. Click “Yes”, it will save this item on the list, otherwise, it will give up the editing or modifying| 
-|Exceptions| remove action cannot be done if there is no item in inventory. If owner added an exist item in inventory,  this item will not on the list and only change the number of quantity for this item|
+1.|Enter My Inventory view|
+2.|User selects an item in their inventory and presses edit.|
+3.|A new activity is created with fields for item details. | 
+|Exceptions|      |
 
 |||
 |----:|-----|
-|Use Case Name|deleteItem| 
+|Use Case Name|1.6 DeleteItem| 
 |User Stories|US01.05.01|
 |Participating Actors|Owner|
 |Goal|Delete the selected items.|
-|Trigger|Edit Button in Inventory activity| 
-|Precondition|Owner logged on; Item in the inventory list.| 
+|Trigger|Edit Button in Inventory activity| 
+|Precondition|Owner logged on; Item in the inventory list.| 
 |Postcondition|On success, the item will be deleted.|
 |Basic Flow|
 1.|In Inventory activity, owner press the Edit button.|
@@ -97,14 +96,15 @@
 5.|User press "Yes" button.|
 |Exceptions||
 
+
 |||
 |----:|-----|
-|Use Case Name|1.6 AddCategory| 
-|User Stories|US01.06.01|
+|Use Case Name|1.7 AddCategory| 
+|User Stories|US01.05.01|
 |Participating Actors|Owner|
 |Goal|Name the category of items which is in Inventory list.|
-|Trigger|Edit Button in Inventory activity| 
-|Precondition|Owner logged on; Item in the inventory list.| 
+|Trigger|Edit Button in Inventory activity| 
+|Precondition|Owner logged on; Item in the inventory list.| 
 |Postcondition|On success, the item changed category.|
 |Basic Flow|
 1.|In Inventory activity, owner press the Edit button.|
@@ -116,44 +116,36 @@
 
 
 
-
 ### Friends
 
 |||
 |----:|-----|
-|Use Case Name|2.1 addFriend| 
+|Use Case Name|2.9 TrackFriend| 
 |User Stories|US02.01.01|
 |Participating Actors|Owner|
-|Goal|Owner can view info of other users and add them to his friend list.|
-|Trigger|"Search" action bar| 
-|Precondition|Owner logged on| 
-|Postcondition|On success, the owner will be added into the friend list of another user|
+|Goal|Track selected friend for owner.|
+|Trigger|Long click on owner or borrower| 
+|Precondition|Owner logged on; selected user logged on| 
+|Postcondition|On success, the owner will see the location of selected user.|
 |Basic Flow|
-1.|Owner press "search" action bar.|
-2.|Poped up a window, asking owner to fill in the username of someone he already knows.|
-3.|Owner will be navigated to another page contains another user's info.|
-4.|Owner may choose to add friend by clicking "Send friend request" button.|
-5.|Owner's potential friend will respond to friend request by clicking "Accept" or "Decline".|
-6.|If accepted, owner and his friend will be mutually added to their friend list.|
+1.|Owner click a user from his friendlist.|
+2.|Owner click "Find my friend" button.|
+3.|Owner will be navigated a google map page. A pin will be marked as user's location.|
 |Exceptions||
 
 |||
 |----:|-----|
-|Use Case Name|2.2 blockUnwanted| 
+|Use Case Name|2.1 AddFriend| 
 |User Stories|US02.02.01|
-|Participating Actors|Owner|
-|Goal|Block unwanted users for owner.|
-|Trigger|"Search" action bar| 
-|Precondition|Owner logged on| 
-|Postcondition|On success, the owner will block unwanted users from sending him friend requests or viewing his info.|
+|Participating Actors|All Users|
+|Goal|Owner can view info of other users and add them to his friend list.|
+|Trigger|"Search" action bar| 
+|Precondition|Owner logged on| 
+|Postcondition|On success, the owner will be added into the friend list of another user|
 |Basic Flow|
-1.|Owner press "search" action bar.|
-2.|Poped up a window, asking owner to fill in the username of someone he already knows.|
-3.|Owner will be navigated to another page contains another user's info.|
-4.|Owner may choose to add friend by clicking "Block this user" button.|
-5. |Followed by a prompt asking the owner if he want to block the selected user.|
-6.|Owner pressed "Yes"|
-7.|Owner's info is now hidden from the selected.|
+1.|User views a publicly listed item, and presses their username from the "owned by" detail.|
+2.|Under profile, "add friend" is pressed.|
+3.|User is added to friends list.|
 |Exceptions||
 
 |||
@@ -162,27 +154,27 @@
 |User Stories|US02.03.01|
 |Participating Actors|Owner|
 |Goal|Remove friends from friend list.|
-|Trigger|Remove Friend button|	
+|Trigger|Press the "minus" button next to a user's name in the friends list.|	
 |Precondition|Owner logged on|	
-|Postcondition|Owner removed his friend from his friend list.|
+|Postcondition|On success, the friend is removed. |
 |Basic Flow|
-1|Owner presses Remove friend button.|
-2|A pop up message appear for confirmation upon removal.|
-3|Owner confirm the removal.|
-4|Owner removes a friend successfully.|
+1|User views friends list.|
+2|User presses the minus button next to friends name.|
+3|A prompt asks for confirmatin|
+4|Owner removes a friend successfully.||
 
 |Use Case Name|2.4 EditProfile|	
 |User Stories|US02.04.01|
-|Participating Actors|Owner|
-|Goal|Add his contact information and city.|
-|Trigger|Add Profile Button|	
-|Precondition|Owner logged on, he has friends in his friend list.|	
-|Postcondition|Owner adds his contact information and city.|
+|Participating Actors|All Users|
+|Goal|Add contact information and city.|
+|Trigger|Edit selected in the My Profile view.|	
+|Precondition|Owner logged on.|	
+|Postcondition|On success, contact information and city are updated.|
 |Basic Flow|
-1|Owner presses Add Profile button.|
-2|Owner enters the add profile page.|
-3|Owner adds his contact information and city.|
-4|Owner add his profile successfully.|
+1|User presses My Profile button.|
+2|User is presented with his profile and presses edit.|
+3|User adds his contact information and city.|
+4|User presses save.|
 
 |||
 |----:|-----|
@@ -190,12 +182,13 @@
 |User Stories|US02.05.01|
 |Participating Actors|Owner or borrower|
 |Goal|View someone's profile.|
-|Trigger|Long click on owner or borrower|	
-|Precondition|Owner or borrower logged on, owner or borrower has profile.|	
-|Postcondition|Device shows someone's profile on the screen.|
+|Trigger|Pressing the user's name under the view for an item.|	
+|Precondition| |	
+|Postcondition|The given profile is displayed.|
 |Basic Flow|
-1|Owner or borrower long clicks someone.|
-2|Device shows someone's profile on the screen.|
+1|User selects a publicly listed item.|
+2|The user name is pressed under owner.|
+3|The selected user's profile is displayed.||
 
 
 ### Browse Search Inventories of Friends
@@ -219,20 +212,20 @@
 |----:|-----|
 |Use Case| 2.7 PublicSearchOfSharedItems.|
 |User Story|US03.02.01|
-|Participating Actors|Owner.|
+|Participating Actors|All Users|
 |Goal| Search for inventory items that are publicly shared.|
-|Trigger|Press friend's inventory button|
+|Trigger|Press search in the search query activit.|
 |Precondition| Borrower logged on.|
 |Postcondition| On success, show a view displaying the publicly shared items that match the search field.|
 |Basic Flow| 
-1.|Borrower clicks search friends' inventories.|
-2.|Dialog appears, borrower enters the item in the text field.|
+1.|Borrower clicks search from home menu.|
+2.|Dialog appears, borrower enters the search information.|
 3.|Borrower clicks the search button.|
-4.|View shows up with friend's name, and information about the item searched.|
+4.|View shows up with matching items.|
 
 |||
 |----:|-----|
-|Use Case Name|2.8 Search Inventories By Category|	
+|Use Case Name|2.8 SearchInventoriesByCategory|	
 |User Stories|US03.01.02|
 |Related User Stories|US03.01.01|
 |Participating Actors|Borrower|
@@ -246,6 +239,8 @@
 3|Borrower search according to category.|
 4|Search results displayed on the screen.|
 
+
+
 ### Trade with Friends
 
 |||
@@ -258,9 +253,9 @@
 |Precondition| Borrower logged on.|
 |Postcondition| On success, show a view confirming the trade is now pending.|
 |Basic Flow| 
-1.|Borrower clicks friends button.|
-2.|Then chooses a friend to offer a trade.|
-3.|Dialog shows up with text fields for item wanted, and item(s) offered in the trade.|
+1.|User opens an item they want to trade for.|
+2.|User selects "offer trade"|
+3.|Dialog shows up with text fields for item(s) offered in the trade.|
 4.|User clicks "make trade".|
 5.|Trade shows up in the "trades pending" panel|
 
@@ -271,7 +266,7 @@
 |User Story|US04.02.01|
 |Participating Actors|Owner/Borrower.|
 |Goal| When a successful trade has been set, a notification is sent to the owner.|
-|Trigger|Press trade button|
+|Trigger|Another user offers me a trade.|
 |Precondition| Borrower logged on.|
 |Postcondition| Notification panel is updated. |
 |Basic Flow| 
@@ -300,7 +295,7 @@
 | Use Case Name:        | 3.4 CounterTrade                                                                                                      |
 | Participating Actors: | Owner                                                                                                             |
 | Goal:                 | Offering a counter trade.                                                                                         |
-| Trigger:              | Declining a trade.                                                                                                |
+| Trigger:              | User selects "counter" under trade notification.                                                                                                |
 | Precondition:         | Owner has a pending trade.                                                                                        |
 | Postcondition:        | On success, owner creates a counter trade.                                                                        |
 | Basic Flow:           |                                                                                                                   |
@@ -330,7 +325,7 @@
 | Postcondition:        | On success, the composed trade or counter-trade has been edited.                              |
 | Basic Flow:           |                                                                                               |
 | 1                     | Owner or Borrower creates a trade or counter-trade                                            |
-| 2                     | System displays a trade or counter-trade that has editable content.                           |
+| 2                     | System displays pending trades.                           |
 | 3                     | Owner or Borrower edits  the trade's details                                                  |
 | 4                     | The trade has been edited and contains the new information.                                   |
 | Exceptions:           |                                                                                               |
