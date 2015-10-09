@@ -4,7 +4,7 @@
 
 |||
 |----:|-----|
-|Use Case| EditItemStatusInInventory|
+|Use Case| 1.1 EditItemStatusInInventory|
 |User Story|US01.01.01|
 |Participating Actors| Owner|
 |Goal| remove, add or edit item status which in Inventory list. Status include name, quantity, quality, category and share or not share|
@@ -20,7 +20,7 @@
 
 |||
 |----:|-----|
-|Use Case| ViewInventory|
+|Use Case| 1.2 ViewInventory|
 |User Story|US01.02.01|
 |Participating Actors| Owner|
 |Goal| View items in inventory and items’ details|
@@ -35,7 +35,7 @@
 
 |||
 |----:|-----|
-|Use Case| ViewEachItemInInventory|
+|Use Case| 1.3 ViewEachItemInInventory|
 |User Story|US01.03.01|
 |Participating Actors| Owner|
 |Goal| View each item and it’s detail(s) in inventory|
@@ -50,7 +50,7 @@
 
 |||
 |----:|-----|
-|Use Case| ItemListsInInventory|
+|Use Case| 1.4 ItemListsInInventory|
 |User Story|US01.03.01|
 |Participating Actors| Owner|
 |Goal|  Owner has 2 lists of item in inventory, one for public and another for private. The one for public could be shareable or non-shareable. Another for private could be for trade or non-trade|
@@ -67,7 +67,7 @@
 
 |||
 |----:|-----|
-|Use Case| EditNModifyItemInInventory|
+|Use Case| 1.5 EditNModifyItemInInventory|
 |User Story|US01.04.01|
 |Participating Actors| Owner|
 |Goal| Edit and modify these items which in inventory|
@@ -82,7 +82,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|AddCategory| 
+|Use Case Name|1.6 AddCategory| 
 |User Stories|US01.05.01|
 |Participating Actors|Owner|
 |Goal|Name the category of items which is in Inventory list.|
@@ -97,7 +97,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|rateItem| 
+|Use Case Name|1.7 rateItem| 
 |User Stories|US01.06.01|
 |Participating Actors|Owner|
 |Goal|Rate the items in Inventory list.|
@@ -112,7 +112,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|addToWishlist| 
+|Use Case Name|1.8 addToWishlist| 
 |User Stories|US01.06.01|
 |Participating Actors|Owner|
 |Goal|Create a wish list for the owner for his/her expected items.|
@@ -131,7 +131,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|addFriend| 
+|Use Case Name|2.1 addFriend| 
 |User Stories|US02.01.01|
 |Participating Actors|Owner|
 |Goal|Owner can view info of other users and add them to his friend list.|
@@ -149,7 +149,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|blockUnwanted| 
+|Use Case Name|2.2 blockUnwanted| 
 |User Stories|US02.02.01|
 |Participating Actors|Owner|
 |Goal|Block unwanted users for owner.|
@@ -170,7 +170,7 @@
 
 |||
 |----:|-----|
-|Use Case| TextualSearchOfInventories|
+|Use Case| 2.3 TextualSearchOfInventories|
 |User Story|US03.01.03|
 |Participating Actors| Borrower.|
 |Goal| Search inventories of all friends. Return to a view of all the items that match, including the names of the owner and the item searched.|
@@ -185,7 +185,7 @@
 
 |||
 |----:|-----|
-|Use Case| PublicSearchOfSharedItems.|
+|Use Case| 2.4 PublicSearchOfSharedItems.|
 |User Story|US03.02.01|
 |Participating Actors|Owner.|
 |Goal| Search for inventory items that are publicly shared.|
@@ -202,7 +202,7 @@
 
 |||
 |----:|-----|
-|Use Case| TradeOffer.|
+|Use Case| 3.1 TradeOffer.|
 |User Story|US04.01.01|
 |Participating Actors|Borrower.|
 |Goal| Offer a trade to one of the borrower's friends. This includes information about the friend, the item wanted, and the item offered in exchange|
@@ -219,7 +219,7 @@
 
 |||
 |----:|-----|
-|Use Case| NotificationOfTrade.|
+|Use Case| 3.2 NotificationOfTrade.|
 |User Story|US04.02.01|
 |Participating Actors|Owner/Borrower.|
 |Goal| When a successful trade has been set, a notification is sent to the owner.|
@@ -233,7 +233,7 @@
 
 |||
 |----:|-----|
-|Use Case| OwnerAcceptOrDenyTrade.|
+|Use Case| 3.3 OwnerAcceptOrDenyTrade.|
 |User Story|US04.03.01|
 |Participating Actors|Owner.|
 |Goal| When a notification has been sent, the owner can accept or deny the request for trade.|
@@ -249,7 +249,7 @@
 |||
 |----------------------:|-------------------------------------------------------------------------------------------------------------------|
 | User Story            | US04.04.01|
-| Use Case Name:        | CounterTrade                                                                                                      |
+| Use Case Name:        | 3.4 CounterTrade                                                                                                      |
 | Participating Actors: | Owner                                                                                                             |
 | Goal:                 | Offering a counter trade.                                                                                         |
 | Trigger:              | Declining a trade.                                                                                                |
@@ -274,7 +274,7 @@
 |||
 |----------------------:|-----------------------------------------------------------------------------------------------|
 | User Story            | US04.05.01            |
-| Use Case Name:        | EditTrade                                                                                     |
+| Use Case Name:        | 3.5 EditTrade                                                                                     |
 | Participating Actors: | Borrower, Owner                                                                               |
 | Goal:                 | Editing the trade or counter-trade                                                            |
 | Trigger:              | Owner or Borrower composes a trade or counter-trade                                           |
@@ -301,7 +301,7 @@
 |||
 |----------------------:|----------------------------------------------------------------------------------|
 | User Story            | US04.06.01            | 
-| Use Case Name:        | RemoveTrade                                                                      |
+| Use Case Name:        | 3.6 RemoveTrade                                                                      |
 | Participating Actors: | Borrower                                                                         |
 | Goal:                 | Remove a trade or counter-trade                                                  |
 | Trigger:              | Borrower chooses an options to remove the composed trade.                        |
@@ -328,7 +328,7 @@
 |||
 |----------------------:|----------------------------------------------------------------------------------|
 | User Story            | US04.07.01            |
-| Use Case Name:        | AcceptTrade                                                                                                                                                                       |
+| Use Case Name:        | 3.7 AcceptTrade                                                                                                                                                                       |
 | Participating Actors: | Owner                                                                                                                                                                             |
 | Goal:                 | Both parties will be emailed with all trade and item information relevant to the trade, and owners comments.                                                                      |
 | Trigger:              | The trade is accepted by the owner                                                                                                                                                |
@@ -358,7 +358,7 @@
 |||
 |----------------------:|----------------------------------------------------------------------------------|
 | User Story            | US04.08.01      |
-| Use Case Name:        | BrowseAllTrades                                                                     |
+| Use Case Name:        | 3.8 BrowseAllTrades                                                                     |
 | Participating Actors: | Owner, Borrower                                                                     |
 | Goal:                 | Browsing all past and current trades involving the Owner/Borrower.                  |
 | Trigger:              | The option of Browse All Trades was selected                                        |
@@ -383,7 +383,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|AttachPhotographToItem|
+|Use Case Name|4.1 AttachPhotographToItem|
 |Participating Actors|Owner|
 |Goal|Owner attaches a photograph to their item|
 |Trigger|Owner edits Details on item, or Creates new item and clicks the "Add Image" button|
@@ -409,7 +409,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|DeletePhotographOfItem|
+|Use Case Name|4.2 DeletePhotographOfItem|
 |Participating Actors|Owner|
 |Goal|Owner deletes a photograph from their item|
 |Trigger|Owner edits Details on Item|
@@ -430,7 +430,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|EnableDisablePhotographDownloads|	
+|Use Case Name|4.3 EnableDisablePhotographDownloads|	
 |User Stories|US06.04.01, US10.01.01|
 |Participating Actors|Game Borrowers|
 |Goal|Enable or disable photograph downloads.|
@@ -448,7 +448,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|CreateInventoryItemsOffline|	
+|Use Case Name|5.1 CreateInventoryItemsOffline|	
 |User Stories|US09.01.01, US09.02.01|
 |Participating Actors|Game Owners|
 |Goal|An owner may add a game to the inventory when offline.|
@@ -463,7 +463,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|PushChangesMadeOffline|	
+|Use Case Name|5.2 PushChangesMadeOffline|	
 |User Stories|US09.01.01, US09.02.01|
 |Participating Actors|Game Owners, Game Borrowers|
 |Goal|An owner may add a game to her inventory when offline and push the changes when connectivity returns. A borrower may offer a trade offline and push the changes when connectivity |
@@ -477,7 +477,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|TradeItemsOffline|	
+|Use Case Name|5.3 TradeItemsOffline|	
 |User Stories|US09.01.01, US09.02.01|
 |Participating Actors|Game Borrowers|
 |Goal|An owner may offer trades while offline and have the expense information pushed online when connectivity is restored.  |
@@ -492,7 +492,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|CacheViewedFriendsProfiles|	
+|Use Case Name|5.4 CacheViewedFriendsProfiles|	
 |User Stories|US09.03.011|
 |Participating Actors|Game Borrowers|
 |Goal|When the borrower views the profile of a friend, it is cached locally so that it can be viewed offline |
