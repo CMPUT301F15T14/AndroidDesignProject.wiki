@@ -153,6 +153,20 @@ As an owner, I want to be able to rate my items.
 Task: In the activity ItemViewDetails, need to implement ViewRating. In the inventory activity, need to add an attribute "rating". As a result, whenever the owner click the item in his inventory, he should be able to view 
 the rating of his item.
 
+Testing:
+```Android
+public class InventoryTest extends ActivityInstrumentationTestCase2{
+
+    public void rateTest(){
+        Item item1= new Item();
+        ItemList itemList=new ItemList();
+        itemList.addItem(item1);
+        itemList.rateitem(item1, 4.5);
+        assertEquals(item1.rating, 4.5);
+    }
+}
+```
+
 US01.07.01
 
 As an owner, I want to be able to create a wish list for my inventory.
