@@ -95,8 +95,76 @@
 3.|Owner confirm by pressing "Finish" button.|
 |Exceptions|Owner did not choose any option from the list. System will name it as "unknown" by default.|
 
+|||
+|----:|-----|
+|Use Case Name|rateItem| 
+|User Stories|US01.06.01|
+|Participating Actors|Owner|
+|Goal|Rate the items in Inventory list.|
+|Trigger|Rate Button in Inventory activity| 
+|Precondition|Owner logged on; Item in the inventory list.| 
+|Postcondition|On success, the item changed rating.|
+|Basic Flow|
+1.|In Inventory activity, owner press the Rate button.|
+2.|Poped up a window, asking user to leave the rating from 1 to 5.|
+3.|Owner confirm by pressing "Confirm" button.|
+|Exceptions||
+
+|||
+|----:|-----|
+|Use Case Name|createWishlist| 
+|User Stories|US01.06.01|
+|Participating Actors|Owner|
+|Goal|Create a wish list for the owner for his/her expected items.|
+|Trigger|"Add to wish list" Button in Inventory activity| 
+|Precondition|Owner logged on; Item not in the inventory list.| 
+|Postcondition|On success, the expected item is in the wish list.|
+|Basic Flow|
+1.|In Inventory activity, owner press the "Add to wish list" button.|
+2.|Poped up a window, asking user to fill in the info about the item, e.g. name, quantity.|
+3.|Owner confirm by pressing "Confirm" button or cancel by "Cancel".|
+|Exceptions||
+
+
 
 ### Friends
+
+|||
+|----:|-----|
+|Use Case Name|addFriend| 
+|User Stories|US02.01.01|
+|Participating Actors|Owner|
+|Goal|Owner can view info of other users and add them to his friend list.|
+|Trigger|"Search" action bar| 
+|Precondition|Owner logged on| 
+|Postcondition|On success, the owner will be added into the friend list of another user|
+|Basic Flow|
+1.|Owner press "search" action bar.|
+2.|Poped up a window, asking owner to fill in the username of someone he already knows.|
+3.|Owner will be navigated to another page contains another user's info.|
+4.|Owner may choose to add friend by clicking "Send friend request" button.|
+5.|Owner's potential friend will respond to friend request by clicking "Accept" or "Decline".|
+6.|If accepted, owner and his friend will be mutually added to their friend list.|
+|Exceptions||
+
+|||
+|----:|-----|
+|Use Case Name|blockUnwanted| 
+|User Stories|US02.02.01|
+|Participating Actors|Owner|
+|Goal|Block unwanted users for owner.|
+|Trigger|"Search" action bar| 
+|Precondition|Owner logged on| 
+|Postcondition|On success, the owner will block unwanted users from sending him friend requests or viewing his info.|
+|Basic Flow|
+1.|Owner press "search" action bar.|
+2.|Poped up a window, asking owner to fill in the username of someone he already knows.|
+3.|Owner will be navigated to another page contains another user's info.|
+4.|Owner may choose to add friend by clicking "Block this user" button.|
+5. |Followed by a prompt asking the owner if he want to block the selected user.|
+6.|Owner pressed "Yes"|
+7.|Owner's info is now hidden from the selected.|
+|Exceptions||
 
 ### Browse Search Inventories of Friends
 
