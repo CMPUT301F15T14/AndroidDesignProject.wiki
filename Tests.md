@@ -1,8 +1,8 @@
-WIP
+always WIP
 
 ## Inventory
 
-US01.01.01
+UseCase 1.1
 ```Java    
     public class InventoryTest extends ActivityInstrumentationTestCase2{
     public void loadItem(){
@@ -23,7 +23,7 @@ US01.01.01
     }
 ```
 
-US01.02.01
+UseCase 1.2
 ```Java    
     public class InventoryTest extends ActivityInstrumentationTestCase2{
        public void ViewInventory(Item testItem){
@@ -33,7 +33,7 @@ US01.02.01
     }    
 ```
 
-US01.03.01
+UseCase 1.3
 ```Java 
     public class InventoryTest extends ActivityInstrumentationTestCase2{
        public void ViewEachItem(){
@@ -48,8 +48,7 @@ US01.03.01
     }
 ```
 
-US01.03.01 (repeated on page too..same number but different case)
-
+UseCase 1.4
 ```Java
     public void ItemStatus(){
         Item item1 = new Item();
@@ -60,7 +59,7 @@ US01.03.01 (repeated on page too..same number but different case)
     }
 ```
 
-US01.04.01
+Use Case 1.5 & 1.6
 ```Java
     public  void addOneItem(ItemList Item){
         Item item1 = new Item();
@@ -85,7 +84,7 @@ US01.04.01
     }
 ```
 
-US01.05.01
+Use Case 1.7
 ```Java
 public class InventoryTest extends ActivityInstrumentationTestCase2{
 
@@ -99,36 +98,9 @@ public class InventoryTest extends ActivityInstrumentationTestCase2{
 }
 ```
 
-US01.06.01
-```Java
-public class InventoryTest extends ActivityInstrumentationTestCase2{
-
-    public void rateTest(){
-        Item item1= new Item();
-        ItemList itemList=new ItemList();
-        itemList.addItem(item1);
-        itemList.rateitem(item1, 4.5);
-        assertEquals(item1.rating, 4.5);
-    }
-}
-```
-
-US01.07.01
-```Java
-public class InventoryTest extends ActivityInstrumentationTestCase2{
-
-    public void wishListTest(){
-        Item item1= new Item();
-        ItemList wishList=new ItemList();
-        wishList.addItem(item1);
-        assertTrue(wishList.contain(item1));
-    }
-}
-```
-
 ## Friends
 
-US02.01.01
+Use Case 2.1
 ```Java
 public class FriendTest extends ActivityInstrumentationTestCase2{
 
@@ -144,23 +116,7 @@ public class FriendTest extends ActivityInstrumentationTestCase2{
 }
 ```
 
-US02.02.01
-```Java
-public class FriendTest extends ActivityInstrumentationTestCase2{
-
-    public void blockTest(){
-        User user1=User();
-        User user2=User();
-
-        user1.blockFriend(user2);
-        assertFalse(user1.isFriend(user1));
-        assertFalse(user2.isFriend(user1));
-        assertNull(user2.viewProfile(user1));
-    }
-}
-```
-
-US02.03.01
+Use Case 2.3
 ```Java
 public class RemoveFriend extends ActivityInstrumentationTestCase2 {
 	public void testRemoveFriends() {
@@ -171,18 +127,20 @@ public class RemoveFriend extends ActivityInstrumentationTestCase2 {
 }
 ```
 
-US02.04.01
+Use Case 2.4
 ```Java
-public class AddProfile extends ActivityInstrumentationTestCase2 {
-	public void testAddFriends() {
+public class EditProfile extends ActivityInstrumentationTestCase2 {
+	public void testEditProfile() {
 		Profile profile = new Profile();
-		profile.addProfile("test");
-		assertProfile("test", profile);
+		profile.setName("aaaa");
+		assertProfile("aaaa", profile);
+		profile.setName("bbb");
+		assertProfile("bbb", profile);
 	}
 }
 ```
 
-US02.05.01
+Use Case 2.5
 ```Java
 public class GetFriendProfile extends ActivityInstrumentationTestCase2 {
 	public void testGetFriendProfile() {
@@ -197,19 +155,7 @@ public class GetFriendProfile extends ActivityInstrumentationTestCase2 {
 
 ## Browse Search Inventories of Friends
 
-US03.01.01
-```Java
-public class SearchInventory extends ActivityInstrumentationTestCase2 {
-	public void testSearchInventory() {
-		InventoryList inventoryList = new InventoryList();
-		Inventory inventory = new Inventory();
-		inventoryList.addInventory("test");
-		assertEquals(inventoryList[0], "test");
-	}
-}
-```
-
-US03.01.02
+Use Case 2.8
 ```Java
 public class SearchByCategory extends ActivityInstrumentationTestCase2 {
 	public void testSearchByCategory() {
@@ -221,6 +167,7 @@ public class SearchByCategory extends ActivityInstrumentationTestCase2 {
 }
 ```
 
+Use Case 2.6
 US03.01.03
 ```Java
 public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
@@ -245,7 +192,7 @@ public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
 }
 ```
 
-US03.02.01
+Use Case 2.7
 ```Java
 public class SearchPubliclySharedItemsOfFriends extends ActivityInstrumentationTestCase2 {
     public void testSearchPubliclySharedItemsOfFriends() {
@@ -277,7 +224,7 @@ public class SearchPubliclySharedItemsOfFriends extends ActivityInstrumentationT
 
 ## Trade with Friends
 
-US04.01.01
+Use Case 3.1
 ```Java
 public class MakeTradeWithFriend extends ActivityInstrumentationTestCase2 {
     public void testMakeTradeWithFriend() {
@@ -306,7 +253,7 @@ public class MakeTradeWithFriend extends ActivityInstrumentationTestCase2 {
 
 ```
 
-US04.02.01
+Use Case 3.2
 ```Java
 public class NotificationOfTrade extends ActivityInstrumentationTestCase2 {
     public void testNotificationOfTrade() {
@@ -335,7 +282,7 @@ public class NotificationOfTrade extends ActivityInstrumentationTestCase2 {
 }
 ```
 
-US04.03.01
+Use Case 3.3
 ```Java
 public class AcceptDeny extends ActivityInstrumentationTestCase2 {
     public void testAcceptDeny() {
@@ -369,7 +316,7 @@ public class AcceptDeny extends ActivityInstrumentationTestCase2 {
 }
 ```
 
-US04.04.01
+Use Case 3.4
 ``` Java
 public class CounterOfferTest extends ActivityInstrumentationTestCase2 {
 	public void testOfferCounterTrade() {
@@ -394,7 +341,7 @@ public class CounterOfferTest extends ActivityInstrumentationTestCase2 {
 }
 ```
 
-US04.05.01
+User Case 3.5
 ``` Java
 public class EditTradeTest extends ActivityInstrumentationTestCase2 {
 	public void testEditTrade() {
@@ -422,7 +369,7 @@ public class EditTradeTest extends ActivityInstrumentationTestCase2 {
 }
 ```
 
-US04.06.01
+Use Case 3.6
 ``` Java 
 public class DeleteTradeTest extends ActivityInstrumentationTestCase2 {
 	public void testDeleteTrade() {
@@ -433,7 +380,7 @@ public class DeleteTradeTest extends ActivityInstrumentationTestCase2 {
 }
 ```
 
-US04.07.01
+Use Case 3.7
 ``` Java
 public class AcceptTradeTest extends ActivityInstrumentationTestCase2 {
 	public void testAcceptTrade() {
@@ -463,7 +410,7 @@ public class AcceptTradeTest extends ActivityInstrumentationTestCase2 {
 }
 ```
 
-US04.08.01
+Use Case 3.8
 ``` Java
 public class BrowseAllTradesTest extends ActivityInstrumentationTestCase2 {
     public void testBrowseAllTrades() {
@@ -480,26 +427,9 @@ public class BrowseAllTradesTest extends ActivityInstrumentationTestCase2 {
 }
 ```
 
-US04.09.01
-``` Java
-public class TradeListTest() {
-    public void tradeViewTest() {
-        User user = new User();
-        User otheruser = new User();
-        TradeList tradeList = new TradeList();
-        Trade trade1 = new Trade(user, otheruser,);
-        Trade trade2 = new Trade(otheruser, user);
-        tradeList.add(trade1);
-        tradeList.add(trade2);
-        ArrayList<Trade> = tradeList.get(user);
-        assertEquals(ArrayList.length(), 2);
-    }
-}
-```
-
 ## Photographs of Items
 
-US06.01.01
+Use Case 4.1
 ``` Java
 public class ItemTest {
     public void photoDetailTest() {
@@ -514,7 +444,7 @@ public class ItemTest {
 }
 ```
 
-US06.02.01
+Use Case 4.1
 ``` Java
 public class PhotoTest {
     public void loadTest() {
@@ -528,7 +458,7 @@ public class PhotoTest {
 }
 ```
 
-US06.03.01
+Use Case 4.2
 ``` Java
     public class PhotoTest {
         public void deleteTest() {
@@ -541,7 +471,7 @@ US06.03.01
     }
 ```
 
-US06.04.01
+Use Case 4.1
 ``` Java
 import java.lang.instrument.Instrumentation;
 public class PhotoTest {
@@ -557,7 +487,7 @@ public class PhotoTest {
 }
 ```
 
-US06.04.01 (same number, different case)
+Use Case 4.3
 ``` Java
 public class ConfigurationTest {
     public void SetPhotoDownloadTest() {
@@ -570,7 +500,6 @@ public class ConfigurationTest {
 }
 ```
 
-US09.01.01
 
 
 
