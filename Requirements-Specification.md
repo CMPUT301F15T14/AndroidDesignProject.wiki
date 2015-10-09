@@ -432,10 +432,10 @@ public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
         u1.addItem(searchItem);
 
 	// user searching
-	User searching = new User();
+        User searching = new User();
 	
-	// user search for item searchitem, returns list of users who have item in their inventory
-	assertTrue(searching.searchForItem(searchItem), {u, u1});
+        // user search for item searchitem, returns list of users who have item in their inventory
+        assertTrue(searching.searchForItem(searchItem), {u, u1});
     }
 }
 ```
@@ -461,7 +461,7 @@ Task: When a user searches for item belonging to friends, it returns only the re
 4.|View shows up with friend's name, and information about the item searched.|
 
 ```Java
-ActivityInstrumentationTestCase2 {
+public class SearchPubliclySharedItemsOfFriends extends ActivityInstrumentationTestCase2 {
     public void testSearchPubliclySharedItemsOfFriends() {
         // public user items
         Inventory i = new Inventory();
@@ -479,7 +479,7 @@ ActivityInstrumentationTestCase2 {
         i.add(item2, u1);
 
         // user searching
-	User searching = new User();
+        User searching = new User();
 
         // Tests
         assertTrue(searching.items(u), item1);
