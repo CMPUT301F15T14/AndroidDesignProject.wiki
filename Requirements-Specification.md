@@ -129,6 +129,18 @@ As an owner, I want to be able to categorize my inventory.
 
 Task: In inventory activity, add an attribute called "category". Whenever user add a new item, it will ask the user to fill in the "category" option by choosing one option from the menu. Also a function called ViewByCategory need to be implemented.
 
+Test:
+public class InventoryTest extends ActivityInstrumentationTestCase2{
+
+    public void AddCategoryforItem(){
+        Item item1= new Item();
+        ItemList itemList=new ItemList();
+        itemList.addItem(item1);
+        itemList.addCategory(item1,"category name");
+        assertEquals(item1.category,"category name");
+    }
+}
+
 US01.06.01
 
 As an owner, I want to be able to rate my items.
