@@ -216,6 +216,22 @@ As an owner, I want to block unwanted followers.
 
 Task: An owner can block unwanted friend request by adding them to a block list. As a result, the blocked user cannot view the info of the owner, or sending him/her friend request.
 
+Testing:
+```Java
+public class FriendTest extends ActivityInstrumentationTestCase2{
+
+    public void blockTest(){
+        User user1=User();
+        User user2=User();
+
+        user1.blockFriend(user2);
+        assertFalse(user1.isFriend(user1));
+        assertFalse(user2.isFriend(user1));
+        assertNull(user2.viewProfile(user1));
+    }
+}
+```
+
 **Brigitte does:**
 
 US02.03.01
