@@ -194,6 +194,22 @@ As an owner, I want to add friends.
 
 Task: An owner can search friends by his username and send him/ her friend request. If his friend approved the request, the owner will be added to his friend's friend list. 
 
+Testing:
+```Java
+public class FriendTest extends ActivityInstrumentationTestCase2{
+
+    public void addFriendTest(){
+        User user1=User();
+        User user2=User();
+
+        user1.addFriend(user2);
+        user2.acceptInvitation(user1);
+        assertTrue(user1.isFriend(user1));
+        assertTrue(user2.isFriend(user1));
+    }
+}
+```
+
 US02.02.01
 
 As an owner, I want to block unwanted followers.
