@@ -25,7 +25,7 @@ As an owner, I want to remove, edit, or add an item to my inventory that I want 
 Task:  In the item list activity, there is a button named Share and after click this button, we can share the items which clicked. The item list should includes the details for items, like quantity, quality, name, and category. And there is another button named Edit, click Edit button and open a dialog or new activity to choose one of remove, edit or add this item which in this list to my inventory.
 
 Test:
-    
+```Java    
     public class InventoryTest extends ActivityInstrumentationTestCase2{
     public  void addItem(ItemList Item){
         Item item1 = new Item();
@@ -39,20 +39,21 @@ Test:
         itemList.removeItem(Item1);
     }
     }
+```
 US01.02.01
 
 As an owner, I want to view my inventory and its details
 
 Task: Click the Inventory button and open a new activity called Inventory which include all items are added into inventory list. And the inventory list includes all items’ details. 
 Test:
-    
+```Java    
     public class InventoryTest extends ActivityInstrumentationTestCase2{
        public void ViewInventory(Item testItem){
           ItemList itemlist = new ItemList();
           ItemList.loadFromFile();
        }
     }    
-
+```
 US01.03.01
 
 As an owner, I want to view each of my inventory items.
@@ -60,7 +61,7 @@ As an owner, I want to view each of my inventory items.
 Task: In inventory list, each item can be clicked and open a new activity named ItemViewDetails. In this activity, item which be selected should show the details like quality, quantity, name and category.
 
 Test: 
- 
+```Java 
     public class InventoryTest extends ActivityInstrumentationTestCase2{
        public void ViewEachItem(){
           Item item1 = new Item();
@@ -72,6 +73,7 @@ Test:
         
       }
     }
+```
 
 US01.03.01 (repeated on page too..same number but different case)
 
@@ -79,6 +81,7 @@ As an owner, not every item in my inventory will be shared or listed. Items that
 
 Task: The share list is different with inventory list, because items may list in inventory but not use for share or some items even not list in inventory list. For this user case,I think we may need at least 4 classes for store those items. 1. InventoryList, 2. ShareList, 3.ItemList, 4.TradeList(a little bit confuse about this user case, need to discuss with team members)
 
+```Java
     public void ItemStatus(){
         Item item1 = new Item();
         ItemList itemList = new ItemList();
@@ -86,7 +89,7 @@ Task: The share list is different with inventory list, because items may list in
         item1 = itemList(Integer (i));
         item1.status = "non-shareable";
     }
-    
+```    
 
 
 US01.04.01
@@ -96,7 +99,7 @@ As an owner, I want to edit and modify inventory items.
 Task: In inventory activity, button Edit is for edit items, like change quantity, quality and category. After edit, it will prompt a dialog to warn that we should save it. The dialog includes 2 button, 1. Save, 2. Cancel. If I hit Cancel, the edit should not change anything and dialog cancel.
 
 Test:
-
+```Java
     public  void addOneItem(ItemList Item){
         Item item1 = new Item();
         ItemList itemList = new ItemList();
@@ -118,7 +121,7 @@ Test:
         itemList.loadFromFile(item1);
 
     }
-    
+```    
 
 
 **Michael does:**
