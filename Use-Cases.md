@@ -166,11 +166,53 @@
 7.|Owner's info is now hidden from the selected.|
 |Exceptions||
 
+|||
+|----:|-----|
+|Use Case Name|2.3 RemoveFriends|	
+|User Stories|US02.03.01|
+|Participating Actors|Owner|
+|Goal|Remove friends from friend list.|
+|Trigger|Remove Friend button|	
+|Precondition|Owner logged on|	
+|Postcondition|Owner removed his friend from his friend list.|
+|Basic Flow|
+1|Owner presses Remove friend button.|
+2|A pop up message appear for confirmation upon removal.|
+3|Owner confirm the removal.|
+4|Owner removes a friend successfully.|
+
+|Use Case Name|2.4 EditProfile|	
+|User Stories|US02.04.01|
+|Participating Actors|Owner|
+|Goal|Add his contact information and city.|
+|Trigger|Add Profile Button|	
+|Precondition|Owner logged on, he has friends in his friend list.|	
+|Postcondition|Owner adds his contact information and city.|
+|Basic Flow|
+1|Owner presses Add Profile button.|
+2|Owner enters the add profile page.|
+3|Owner adds his contact information and city.|
+4|Owner add his profile successfully.|
+
+|||
+|----:|-----|
+|Use Case Name|2.5 View Profile|	
+|User Stories|US02.05.01|
+|Participating Actors|Owner or borrower|
+|Goal|View someone's profile.|
+|Trigger|Long click on owner or borrower|	
+|Precondition|Owner or borrower logged on, owner or borrower has profile.|	
+|Postcondition|Device shows someone's profile on the screen.|
+|Basic Flow|
+1|Owner or borrower long clicks someone.|
+2|Device shows someone's profile on the screen.|
+
+
 ### Browse Search Inventories of Friends
 
 |||
 |----:|-----|
-|Use Case| 2.3 TextualSearchOfInventories|
+|Use Case| 2.6 TextualSearchOfInventories|
 |User Story|US03.01.03|
 |Participating Actors| Borrower.|
 |Goal| Search inventories of all friends. Return to a view of all the items that match, including the names of the owner and the item searched.|
@@ -185,7 +227,7 @@
 
 |||
 |----:|-----|
-|Use Case| 2.4 PublicSearchOfSharedItems.|
+|Use Case| 2.7 PublicSearchOfSharedItems.|
 |User Story|US03.02.01|
 |Participating Actors|Owner.|
 |Goal| Search for inventory items that are publicly shared.|
@@ -197,6 +239,22 @@
 2.|Dialog appears, borrower enters the item in the text field.|
 3.|Borrower clicks the search button.|
 4.|View shows up with friend's name, and information about the item searched.|
+
+|||
+|----:|-----|
+|Use Case Name|2.8 Search Inventories By Category|	
+|User Stories|US03.01.02|
+|Related User Stories|US03.01.01|
+|Participating Actors|Borrower|
+|Goal|Search for inventories by category.|
+|Trigger|Search button|	
+|Precondition|Borrower logged on|	
+|Postcondition|Device shows search results on the screen.|
+|Basic Flow|
+1|Borrower clicks Search button.|
+2|Borrower enter Search Page.|
+3|Borrower search according to category.|
+4|Search results displayed on the screen.|
 
 ### Trade with Friends
 
