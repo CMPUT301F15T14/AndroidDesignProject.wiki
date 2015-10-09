@@ -132,7 +132,11 @@ Test:
 
 US01.05.01
 
-As an owner, I want to be able to categorize my inventory.
+
+
+US01.06.01
+
+As an owner, I want the category for an item to be one of 10 relevant categories for <THINGS>.
 
 Task: In inventory activity, add an attribute called "category". Whenever user add a new item, it will ask the user to fill in the "category" option by choosing one option from the menu. Also a function called ViewByCategory need to be implemented.
 
@@ -146,27 +150,6 @@ public class InventoryTest extends ActivityInstrumentationTestCase2{
         itemList.addItem(item1);
         itemList.addCategory(item1,"category name");
         assertEquals(item1.category,"category name");
-    }
-}
-```
-
-US01.06.01
-
-As an owner, I want to be able to rate my items.
-
-Task: In the activity ItemViewDetails, need to implement ViewRating. In the inventory activity, need to add an attribute "rating". As a result, whenever the owner click the item in his inventory, he should be able to view 
-the rating of his item.
-
-Testing:
-```Java
-public class InventoryTest extends ActivityInstrumentationTestCase2{
-
-    public void rateTest(){
-        Item item1= new Item();
-        ItemList itemList=new ItemList();
-        itemList.addItem(item1);
-        itemList.rateitem(item1, 4.5);
-        assertEquals(item1.rating, 4.5);
     }
 }
 ```
