@@ -27,6 +27,10 @@ Task:  In the item list activity, there is a button named Share and after click 
 Test:
 ```Java    
     public class InventoryTest extends ActivityInstrumentationTestCase2{
+    public void loadItem(){
+        ItemList itemList = new ItemList();
+        itemList.loadFromFile();
+    }
     public  void addItem(ItemList Item){
         Item item1 = new Item();
         ItemList itemList = new ItemList();
