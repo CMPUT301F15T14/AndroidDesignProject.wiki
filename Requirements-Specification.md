@@ -154,7 +154,7 @@ Task: In the activity ItemViewDetails, need to implement ViewRating. In the inve
 the rating of his item.
 
 Testing:
-```Android
+```Java
 public class InventoryTest extends ActivityInstrumentationTestCase2{
 
     public void rateTest(){
