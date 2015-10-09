@@ -131,7 +131,28 @@ Test:
 **Michael does:**
 
 US01.05.01
+As an owner, I want to delete inventory items.
+Task: In the itemList activity, there is a "Edit" button. By clicking the "Edit" button, user can choose what items he wants to discard from the inventory.
+```Java
+public class InventoryTest extends ActivityInstrumentationTestCase2{
+	public void loadItem(){
+		ItemList itemList = new ItemList();
+		itemList.loadFromFile();
+    }
+	public  void addItem(ItemList Item){
+		Item item1 = new Item();
+		ItemList itemList = new ItemList();
+		itemList.addItem(Item1);
 
+    }
+	public void removeOneItem(ItemList Item){
+		Item item1 = new Item();
+		ItemList itemList = new ItemList();
+		itemList.removeItem(Item1);
+		assertNull(itemList.Item1);
+    }
+}
+```
 
 
 US01.06.01
