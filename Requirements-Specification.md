@@ -400,16 +400,16 @@ US03.01.03
 ```Java
 public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
     public void testSearchItemsOfFriends() {
-// Item to search for
-Item searchItem = new Item();
+        // Item to search for
+        Item searchItem = new Item();
 
-// User objects
-User u = new User();
-User u1 = new User();
+        // User objects
+        User u = new User();
+        User u1 = new User();
 
-// Adding item to user inventory
-u.addItem(searchItem);
-u1.addItem(searchItem);
+        // Adding item to user inventory
+        u.addItem(searchItem);
+        u1.addItem(searchItem);
 
 	// user searching
 	User searching = new User();
@@ -424,27 +424,27 @@ US03.02.01
 ```Java
 ActivityInstrumentationTestCase2 {
     public void testSearchPubliclySharedItemsOfFriends() {
-// public user items
-Inventory i = new Inventory();
+        // public user items
+        Inventory i = new Inventory();
 
-// item objects
-Item item1 = new Item();
-Item Item2 = new Item();
+        // item objects
+        Item item1 = new Item();
+        Item Item2 = new Item();
 
-//User objects
-User u = new User();
-User u1 = new User();
+        //User objects
+        User u = new User();
+        User u1 = new User();
 
-// add item to inventory
-i.add(item1, u);
-i.add(item2, u1);
+        // add item to inventory
+        i.add(item1, u);
+        i.add(item2, u1);
 
-// user searching
+        // user searching
 	User searching = new User();
 
-// Tests
-assertTrue(searching.items(u), item1);
-assertTrue(searching.items(u1), item2);		
+        // Tests
+        assertTrue(searching.items(u), item1);
+        assertTrue(searching.items(u1), item2);		
     }
 }
 
@@ -453,10 +453,95 @@ assertTrue(searching.items(u1), item2);
 
 US04.01.01
 
+```Java
+public class MakeTradeWithFriend extends ActivityInstrumentationTestCase2 {
+    public void testMakeTradeWithFriend() {
+        // item objects
+        Item item1 = new Item();
+        Item Item2 = new Item();
+
+        //User objects
+        User u = new User();
+        User u1 = new User();
+
+        //inventory object
+        Inventory i = new Inventory();
+        
+        // add item to inventory
+        i.add(item1, u);
+        i.add(item2, u1);
+
+        Trade trade = new Trade();
+        trade.addItem(item1);
+        trade.addItem(item2);
+
+        assertTrue(trade.set(), true);
+    }
+}
+
+```
+
 US04.02.01
+```Java
+public class NotificationOfTrade extends ActivityInstrumentationTestCase2 {
+    public void testNotificationOfTrade() {
+        // item objects
+        Item item1 = new Item();
+        Item Item2 = new Item();
 
+        //User objects
+        User u = new User();
+        User u1 = new User();
+
+        //inventory object
+        Inventory i = new Inventory();
+
+        // add item to inventory
+        i.add(item1, u);
+        i.add(item2, u1);
+
+        Trade trade = new Trade();
+        trade.addItem(item1);
+        trade.addItem(item2);
+
+        trade.set();
+        assertTrue(trade.sendNotificationOfTrade(), true);
+    }
+}
+```
 US04.03.01
+```Java
+public class AcceptDeny extends ActivityInstrumentationTestCase2 {
+    public void testAcceptDeny() {
+	// item objects
+	Item item1 = new Item();
+	Item Item2 = new Item();
 
+	//User objects
+	User u = new User();
+	User u1 = new User();
+
+	//inventory object
+	Inventory i = new Inventory();
+
+	// add item to inventory
+	i.add(item1, u);
+	i.add(item2, u1);
+
+	Trade trade = new Trade();
+	trade.addItem(item1);
+	trade.addItem(item2);
+
+	trade.set();
+	
+	assertTrue(u.accept(), true);
+
+	trade.unset();
+
+	assertTrue(u.deny(), true);
+    }
+}
+```
 **Ryan does:**
 
 US04.04.01
