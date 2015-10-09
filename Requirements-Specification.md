@@ -397,6 +397,11 @@ public class SearchByCategory extends ActivityInstrumentationTestCase2 {
 **Aaron does:**
 
 US03.01.03
+
+As an borrower, I want to search/browse the inventories of my friends by textual query.
+
+Task: Enter an item into the search friends’ inventories field and return a comprehensive list of all the friends who have the item that was searched.
+
 ```Java
 public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
     public void testSearchItemsOfFriends() {
@@ -420,6 +425,10 @@ public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
 }
 ```
 US03.02.01
+
+As an owner, any of my publicly shared items will be browseable / searchable by my friends.
+
+Task: When a user searches for item belonging to friends, it returns only the results that are flagged as publicly shared items.
 
 ```Java
 ActivityInstrumentationTestCase2 {
@@ -453,6 +462,10 @@ ActivityInstrumentationTestCase2 {
 
 US04.01.01
 
+As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
+
+Task: Borrower offers a trade to one of their friends.  The trade includes the item the borrower wants, plus what the borrower is offering up in the trade. 
+
 ```Java
 public class MakeTradeWithFriend extends ActivityInstrumentationTestCase2 {
     public void testMakeTradeWithFriend() {
@@ -482,6 +495,11 @@ public class MakeTradeWithFriend extends ActivityInstrumentationTestCase2 {
 ```
 
 US04.02.01
+
+As an owner, when a borrower offers a trade I will be notified of the trade.
+
+Task: When a borrower clicks the “make trade” button (assuming it’s a valid trade), a notification is sent to the owner informing them of the pending trade. 
+
 ```Java
 public class NotificationOfTrade extends ActivityInstrumentationTestCase2 {
     public void testNotificationOfTrade() {
@@ -510,6 +528,11 @@ public class NotificationOfTrade extends ActivityInstrumentationTestCase2 {
 }
 ```
 US04.03.01
+
+As an owner, I can accept or decline a trade.
+
+Task: To have the ability to accept or decline a trade that has been offered.
+
 ```Java
 public class AcceptDeny extends ActivityInstrumentationTestCase2 {
     public void testAcceptDeny() {
