@@ -114,20 +114,6 @@
 
 
 
-|||
-|----:|-----|
-|Use Case Name|1.8 addToWishlist| 
-|User Stories|US01.06.01|
-|Participating Actors|Owner|
-|Goal|Create a wish list for the owner for his/her expected items.|
-|Trigger|"Add to wish list" Button in Inventory activity| 
-|Precondition|Owner logged on; Item not in the inventory list.| 
-|Postcondition|On success, the expected item is in the wish list.|
-|Basic Flow|
-1.|In Inventory activity, owner press the "Add to wish list" button.|
-2.|Poped up a window, asking user to fill in the info about the item, e.g. name, quantity.|
-3.|Owner confirm by pressing "Confirm" button or cancel by "Cancel".|
-|Exceptions||
 
 
 
