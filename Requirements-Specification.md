@@ -95,7 +95,30 @@ As an owner, I want to edit and modify inventory items.
 
 Task: In inventory activity, button Edit is for edit items, like change quantity, quality and category. After edit, it will prompt a dialog to warn that we should save it. The dialog includes 2 button, 1. Save, 2. Cancel. If I hit Cancel, the edit should not change anything and dialog cancel.
 
+Test:
 
+    public  void addOneItem(ItemList Item){
+        Item item1 = new Item();
+        ItemList itemList = new ItemList();
+        itemList.addItem(Item1);
+
+    }
+    public void removeOneItem(ItemList Item){
+        Item item1 = new Item();
+        ItemList itemList = new ItemList();
+        itemList.removeItem(Item1);
+    }
+
+    public void ViewEachItem(){
+        Item item1 = new Item();
+        ItemList itemList = new ItemList();
+        itemList.addItem(item1);
+        itemList.saveInFile();
+
+        itemList.loadFromFile(item1);
+
+    }
+    
 
 
 **Michael does:**
