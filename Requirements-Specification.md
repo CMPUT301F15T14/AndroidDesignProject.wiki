@@ -402,6 +402,21 @@ As an borrower, I want to search/browse the inventories of my friends by textual
 
 Task: Enter an item into the search friends’ inventories field and return a comprehensive list of all the friends who have the item that was searched.
 
+|||
+|----:|-----|
+|Use Case| TextualSearchOfInventories|
+|User Story|US03.01.03|
+|Participating Actors| Borrower.|
+|Goal| Search inventories of all friends. Return to a view of all the items that match, including the names of the owner and the item searched.|
+|Trigger|Press friend's inventory button|
+|Precondition| Borrower logged on.|
+|Postcondition| On success, show a view of the items that match the search.|
+|Basic Flow| 
+1.|Borrower clicks search friends' inventories.|
+2.|Dialog appears, borrower enters the item in the text field.|
+3.|Borrower clicks the search button.|
+4.|View shows up with friend's name, and information about the item searched.|
+
 ```Java
 public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
     public void testSearchItemsOfFriends() {
@@ -429,6 +444,21 @@ US03.02.01
 As an owner, any of my publicly shared items will be browseable / searchable by my friends.
 
 Task: When a user searches for item belonging to friends, it returns only the results that are flagged as publicly shared items.
+
+|||
+|----:|-----|
+|Use Case| PublicSearchOfSharedItems.|
+|User Story|US03.02.01|
+|Participating Actors|Owner.|
+|Goal| Search for inventory items that are publicly shared.|
+|Trigger|Press friend's inventory button|
+|Precondition| Borrower logged on.|
+|Postcondition| On success, show a view displaying the publicly shared items that match the search field.|
+|Basic Flow| 
+1.|Borrower clicks search friends' inventories.|
+2.|Dialog appears, borrower enters the item in the text field.|
+3.|Borrower clicks the search button.|
+4.|View shows up with friend's name, and information about the item searched.|
 
 ```Java
 ActivityInstrumentationTestCase2 {
@@ -466,6 +496,22 @@ As an borrower, I want to offer a trade with a friend. A trade will consist of a
 
 Task: Borrower offers a trade to one of their friends.  The trade includes the item the borrower wants, plus what the borrower is offering up in the trade. 
 
+|||
+|----:|-----|
+|Use Case| TradeOffer.|
+|User Story|US04.01.01|
+|Participating Actors|Borrower.|
+|Goal| Offer a trade to one of the borrower's friends. This includes information about the friend, the item wanted, and the item offered in exchange|
+|Trigger|Press trade button|
+|Precondition| Borrower logged on.|
+|Postcondition| On success, show a view confirming the trade is now pending.|
+|Basic Flow| 
+1.|Borrower clicks friends button.|
+2.|Then chooses a friend to offer a trade.|
+3.|Dialog shows up with text fields for item wanted, and item(s) offered in the trade.|
+4.|User clicks "make trade".|
+5.|Trade shows up in the "trades pending" panel|
+
 ```Java
 public class MakeTradeWithFriend extends ActivityInstrumentationTestCase2 {
     public void testMakeTradeWithFriend() {
@@ -500,6 +546,19 @@ As an owner, when a borrower offers a trade I will be notified of the trade.
 
 Task: When a borrower clicks the “make trade” button (assuming it’s a valid trade), a notification is sent to the owner informing them of the pending trade. 
 
+|||
+|----:|-----|
+|Use Case| NotificationOfTrade.|
+|User Story|US04.02.01|
+|Participating Actors|Owner/Borrower.|
+|Goal| When a successful trade has been set, a notification is sent to the owner.|
+|Trigger|Press trade button|
+|Precondition| Borrower logged on.|
+|Postcondition| Notification panel is updated. |
+|Basic Flow| 
+1.|Borrower clicks "make trade"|
+2.|Notification is sent to the owner.|
+
 ```Java
 public class NotificationOfTrade extends ActivityInstrumentationTestCase2 {
     public void testNotificationOfTrade() {
@@ -532,6 +591,20 @@ US04.03.01
 As an owner, I can accept or decline a trade.
 
 Task: To have the ability to accept or decline a trade that has been offered.
+
+|||
+|----:|-----|
+|Use Case| OwnerAcceptOrDenyTrade.|
+|User Story|US04.03.01|
+|Participating Actors|Owner.|
+|Goal| When a notification has been sent, the owner can accept or deny the request for trade.|
+|Trigger|Press accept of deny button|
+|Precondition| Owner logged on.|
+|Postcondition| Trade is moved from pending trades view./list |
+|Basic Flow| 
+1.|Owner checks notification.|
+2.|Owner accepts or denies the request for trade.|
+3.|Trades pending view is then updated.|
 
 ```Java
 public class AcceptDeny extends ActivityInstrumentationTestCase2 {
