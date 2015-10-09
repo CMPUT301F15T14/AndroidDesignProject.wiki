@@ -49,7 +49,7 @@ Test:
     public class InventoryTest extends ActivityInstrumentationTestCase2{
        public void ViewInventory(Item testItem){
           ItemList itemlist = new ItemList();
-          ItemList.addItem(testItem);
+          ItemList.loadFromFile();
        }
     }    
 
@@ -78,6 +78,16 @@ US01.03.01 (repeated on page too..same number but different case)
 As an owner, not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be. As an owner, I might use them for trades.
 
 Task: The share list is different with inventory list, because items may list in inventory but not use for share or some items even not list in inventory list. For this user case,I think we may need at least 4 classes for store those items. 1. InventoryList, 2. ShareList, 3.ItemList, 4.TradeList(a little bit confuse about this user case, need to discuss with team members)
+
+    public void ItemStatus(){
+        Item item1 = new Item();
+        ItemList itemList = new ItemList();
+        itemList.loadFromfile();
+        item1 = itemList(Integer (i));
+        item1.status = "non-shareable";
+    }
+    
+
 
 US01.04.01
 
