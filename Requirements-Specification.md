@@ -197,6 +197,11 @@ public class InventoryTest extends ActivityInstrumentationTestCase2{
 ## Friends
 
 US02.01.01
+As an owner, I want to track people I know. Adding a textual username should be enough.
+Task: In the friendLists, long click the selected user, then click "Find my friend" button in the user's profile page. Need to link to a third party map app (etc, google map) if necessary, and pin the user's location on the map. 
+
+
+US02.02.01
 
 As an owner, I want to add friends.
 
@@ -218,27 +223,7 @@ public class FriendTest extends ActivityInstrumentationTestCase2{
 }
 ```
 
-US02.02.01
 
-As an owner, I want to block unwanted followers.
-
-Task: An owner can block unwanted friend request by adding them to a block list. As a result, the blocked user cannot view the info of the owner, or sending him/her friend request.
-
-Testing:
-```Java
-public class FriendTest extends ActivityInstrumentationTestCase2{
-
-    public void blockTest(){
-        User user1=User();
-        User user2=User();
-
-        user1.blockFriend(user2);
-        assertFalse(user1.isFriend(user1));
-        assertFalse(user2.isFriend(user1));
-        assertNull(user2.viewProfile(user1));
-    }
-}
-```
 
 **Brigitte does:**
 
