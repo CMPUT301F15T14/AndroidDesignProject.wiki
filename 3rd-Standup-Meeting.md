@@ -18,6 +18,7 @@ Bridgette
 -What I plan to do: Work on part 3 during meeting
 -What's preventing me from proceeding: busy with midterms
 
+Ryan
 -What I did: User cases, test code
 -What I plan to do: start on part 3
 -What's preventing me from proceeding: busy with midterms
