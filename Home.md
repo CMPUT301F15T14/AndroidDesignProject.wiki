@@ -1,8 +1,12 @@
 ## Welcome to the AndroidDesignProject wiki!
 
-[Glossary](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Glossary)
+[Use Cases](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Use-Cases)
 
-[Requirements Specification](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Requirements-Specification)
+[UI Mockup](https://raw.githubusercontent.com/CMPUT301F15T14/AndroidDesignProject/master/docs/UI%20diagram.png)
+
+[Release Planning](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Release-Planning)
+
+[Glossary](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Glossary)
 
 ---
 ### Standup Meetings:
@@ -10,3 +14,5 @@
 [Standup Meeting #1](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/1st-Standup-meeting)
 
 [Standup Meeting #2](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/2nd-Standup-Meeting)
+
+[Standup Meeting #3](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/3rd-Standup-Meeting)
