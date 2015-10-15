@@ -120,7 +120,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|2.9 TrackFriend| 
+|Use Case Name|2.1 TrackFriend| 
 |User Stories|US02.01.01|
 |Participating Actors|Owner|
 |Goal|Track selected friend for owner.|
@@ -135,7 +135,7 @@
 
 |||
 |----:|-----|
-|Use Case Name|2.1 AddFriend| 
+|Use Case Name|2.2 AddFriend| 
 |User Stories|US02.02.01|
 |Participating Actors|All Users|
 |Goal|Owner can view info of other users and add them to his friend list.|
