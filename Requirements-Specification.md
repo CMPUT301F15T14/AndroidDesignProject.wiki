@@ -447,6 +447,13 @@ public class SearchPubliclySharedItemsOfFriends extends ActivityInstrumentationT
         // public user items
         Inventory i = new Inventory();
 
+        // grab textual query
+        EditText e = (EditText) findViewById(viewWithSearch);
+
+        // set string to the value entered in search bar
+        String stringItem1 = e.getText().toString();
+        String stringItem2 = e.getText().toString();
+
         // item objects
         Item item1 = new Item();
         Item Item2 = new Item();
@@ -463,8 +470,8 @@ public class SearchPubliclySharedItemsOfFriends extends ActivityInstrumentationT
         User searching = new User();
 
         // Tests
-        assertTrue(searching.items(u), item1);
-        assertTrue(searching.items(u1), item2);		
+        assertTrue(searching.itemsByTextualQuery(stringItem1), item1);
+        assertTrue(searching.itemsByTextualQuery(stringItem2), item2);		
     }
 }
 
