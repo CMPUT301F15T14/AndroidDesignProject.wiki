@@ -397,6 +397,12 @@ public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
     public void testSearchItemsOfFriends() {
         // Item to search for
         Item searchItem = new Item();
+        
+        // text field to search for item
+        EditText et = (EditText) findViewById(viewWithSearch);
+        
+        // get string from edittext object, assuming search is for searchitem
+        String query = et.getText().toString();
 
         // User objects
         User u = new User();
@@ -410,7 +416,7 @@ public class SearchItemsOfFriends extends ActivityInstrumentationTestCase2 {
         User searching = new User();
 	
         // user search for item searchitem, returns list of users who have item in their inventory
-        assertTrue(searching.searchForItem(searchItem), {u, u1});
+        assertTrue(searching.searchForItemByTextualQuery(query), {u, u1});
     }
 }
 ```
