@@ -19,3 +19,7 @@ Major Features: Items can now have categories assigned by the owner (1.7). Users
 Use Cases to be done: 1.7, 2.1, 2.2, 2.3, 2.6, 2.8, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 5.1, 5.2, 5.3, 5.4
 
 User Stories this covers: US01.05.01, US02.01.01, US02.02.01, US02.03.01, US03.01.03, US03.01.02, US04.01.01, US04.02.01, US04.03.01, US04.04.01, US04.05.01, US04.06.01, US04.07.01, US04.08.01, US09.01.01, US09.02.01, US09.03.01
+
+**Work Breakdown:**
+
+>
