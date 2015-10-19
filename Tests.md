@@ -503,7 +503,7 @@ public class PhotoTest {
 
 Use Case 4.3
 ``` Java
-public class ConfigurationTest {
+public class ConfigurationTest extends ActivityInstrumentationTestCase2 {
     public void SetPhotoDownloadTest() {
         Configuration config = new Configuration();
         config.setDownloadPhotos(Boolean.FALSE);
@@ -514,8 +514,12 @@ public class ConfigurationTest {
 }
 ```
 
+Use Case 5.1
+``` Java
+public class CreateInventoryItemsOfflineTest extends ActivityInstrumentationTestCase2 {
 
-
+}
+```
 
 
 
