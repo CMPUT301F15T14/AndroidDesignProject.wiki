@@ -12,7 +12,7 @@ User Stories this covers: US01.01.01, US01.02.01, US01.03.01, US01.04.01, US01.0
 
 > 1.1, 4.1, 1.4 | ______Ryan S.____ | Due:
 
-> 1.2, 1.3 | ________ | Due:
+> 1.2, 1.3 | ____Michael Xi____ | Due:
 
 > 1.5, 1.6, 4.2 | ________ | Due:
 
@@ -32,7 +32,7 @@ User Stories this covers: US01.05.01, US02.01.01, US02.02.01, US02.03.01, US03.0
 
 **Work Breakdown:**
 
-> 1.7 | _________ | Due: 
+> 1.7 | ____Michael Xi_____ | Due: 
 
 > 2.1, 2.2, 2.3 | ____Ryan S._____ | Due:
 
