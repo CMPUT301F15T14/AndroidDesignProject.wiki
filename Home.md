@@ -8,6 +8,8 @@
 
 [Glossary](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Glossary)
 
+[UML](https://raw.githubusercontent.com/CMPUT301F15T14/AndroidDesignProject/master/docs/MVC_UML.jpeg)
+
 ---
 ### Standup Meetings:
 
