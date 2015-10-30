@@ -18,3 +18,4 @@
 [Standup Meeting #2](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/2nd-Standup-Meeting)
 
 [Standup Meeting #3](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/3rd-Standup-Meeting)
+[Standup Meeting #4](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/4th-Stand-Up-Meeting)
