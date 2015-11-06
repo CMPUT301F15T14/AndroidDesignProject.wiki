@@ -37,8 +37,8 @@ User Stories this covers: US01.05.01, US02.01.01, US02.02.01, US02.03.01, US03.0
 
 > 2.6, 2.8 | __Joel J_________
 
-> 3.1, 3.5. 3.6, 3.8 | ______Suzanne B._______ 
+> 3.1, 3.5. 3.6, 3.8 | ______Suzanne B. Tianyu Hu_______ 
 
 > 3.2, 3.3, 3.4, 3.7 | __Aaron A________ 
 
-> 5.1, 5.2, 5.3, 5.4 | __Tianyu Hu__Brigitte Ng___
+> 5.1, 5.2, 5.3, 5.4 | ___Brigitte Ng___
