@@ -10,6 +10,8 @@
 
 [UML](https://raw.githubusercontent.com/CMPUT301F15T14/AndroidDesignProject/master/docs/MVC_UML.jpeg)
 
+[Java Documentation](https://github.com/CMPUT301F15T14/AndroidDesignProject/raw/master/docs/JavaDocs/index.html)
+
 ---
 ### Standup Meetings:
 
