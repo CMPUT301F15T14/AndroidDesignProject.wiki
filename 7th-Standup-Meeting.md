@@ -1,3 +1,5 @@
+MEETING THURSDAY ANYTIME YOU CAN SHOW UP
+
 Brigitte
 
 1.searching, making test work
@@ -54,5 +56,3 @@ fixed user test, added mainactivity/profileactivity ui
 best documentation!
 
 behind; need points for project part 5 (less than half done); difficult final
-
-MEETING THURSDAY ANYTIME YOU CAN SHOW UP
