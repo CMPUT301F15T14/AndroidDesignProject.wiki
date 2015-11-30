@@ -1,5 +1,7 @@
 ## Welcome to the AndroidDesignProject wiki!
 
+[Bonus: Video Demo](https://youtu.be/p1fr_ayHiH4)
+
 [Use Cases](https://github.com/CMPUT301F15T14/AndroidDesignProject/wiki/Use-Cases)
 
 [UI Mockup](https://raw.githubusercontent.com/CMPUT301F15T14/AndroidDesignProject/master/docs/UI%20diagram.png)
